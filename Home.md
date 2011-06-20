@@ -6,3 +6,13 @@ It can be configured to work with a few search providers, including NZBMatrix, N
 
 Installation is just as easy, just download it, and run "python headphones.py" (you can add a -q or -d in there to daemonize the app)
 
+To use the headphonesinit.d file:
+
+adjust settings in file (installpath and run as user)
+copy/move it to /etc/init.d/headphones
+sudo chmod +x /etc/init.d/headphones
+sudo update-rc.d /etc/init.d/headphones defaults
+sudo /etc/init.d/headphones start | stop | reload | restart
+
+
+
