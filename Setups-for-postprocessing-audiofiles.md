@@ -28,5 +28,25 @@ You can install Albumidentify (and Headphones) with this script: http://dl.dropb
 `sudo chmod +x LaSi.sh`  
 `./LaSi.sh`  
 
+Basically you can git clone AlbumIdentify the same as beets, but it has some dependencys.
+Installation:    
+`git clone https://github.com/scottr/albumidentify.git .albumidentify`    
+`sudo apt-get install python-musicbrainz2 python-imaging libsndfile1 sndfile-programs libofa0`  
+`sudo apt-get install mpg123 mp3gain flac vorbisgain vorbis-tools`  
+
+You only need to edit the configfile to your own likings:
+`cd .albumidentify`  
+`cp albumidentifyrc.dist ~/.albumidentifyrc`  
+`nano ~/.albumidentifyrc`  
+  
+Create Sab2Album.sh and you can run this in a bashscript as a postprocessor:  
+`#!/usr/bin/env bash`  
+`#`  
+`/usr/bin/python /home/user/.albumidentify/renamealbum -R --no-embed-coverart "$1"`
+
+After that 'sudo chmod +x Sab2Album.sh' and you are good to go. 
+Just make sure you set it as script on the category in Sabnzbd that Headphones sends nzb's to.
+
+
 
 
