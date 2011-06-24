@@ -20,7 +20,7 @@ Create Headphones2Beets.sh in your postprocessingdirectory and add the following
 After that 'sudo chmod +x Headphones2Beets.sh' and you are good to go. 
 Just make sure you set it as script on the category in Sabnzbd that Headph ones sends nzb's to.
 
-###Another solution for postprocessing Headphones(Ubuntu/Debian):
+###Another solution for postprocessing Headphones (Ubuntu/Debian):
 Another solution is AlbumIdentify, that also adds replaygain to all your files (optional).
 You can install Albumidentify (and Headphones) with this script: http://dl.dropbox.com/u/18712538/LaSi/LaSi.sh  
 
