@@ -22,6 +22,11 @@ Just make sure you set it as script on the category in Sabnzbd that Headph ones 
 
 ###Another solution for postprocessing Headphones(Ubuntu/Debian):
 Another solution is AlbumIdentify, that also adds replaygain to all your files (optional).
-You can install Albumidentify (and Headphones) with this script: http://dl.dropbox.com/u/18712538/LaSi/LaSi.sh
+You can install Albumidentify (and Headphones) with this script: http://dl.dropbox.com/u/18712538/LaSi/LaSi.sh  
+
+`wget http://dl.dropbox.com/u/18712538/LaSi/LaSi.sh`  
+`sudo chmod +x LaSi.sh`  
+`./LaSi.sh`  
+
 
 
