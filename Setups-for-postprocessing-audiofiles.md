@@ -1,4 +1,4 @@
-###Short Beets-setup-guide for ubuntu:
+###Short Beets Setupguide for Ubuntu:
   
 `sudo apt-get install python-dev python-setuptools python-pip`  
 `git clone https://github.com/sampsyo/beets.git .beets`  
@@ -20,7 +20,7 @@ Create Headphones2Beets.sh in your postprocessingdirectory and add the following
 After that 'sudo chmod +x Headphones2Beets.sh' and you are good to go. 
 Just make sure you set it as script on the category in Sabnzbd that Headph ones sends nzb's to.
 
-###Short AlbumIdentify Setup guide (Ubuntu/Debian):
+###Short AlbumIdentify Setupguide (Ubuntu/Debian):
 Another solution is AlbumIdentify, that also adds replaygain to all your files (optional).
 You can install Albumidentify (and Headphones) with this script: http://dl.dropbox.com/u/18712538/LaSi/LaSi.sh  
 
@@ -34,7 +34,7 @@ Installation:
 `sudo apt-get install python-musicbrainz2 python-imaging libsndfile1 sndfile-programs libofa0`  
 `sudo apt-get install mpg123 mp3gain flac vorbisgain vorbis-tools`  
 
-You only need to edit the configfile to your own likings:
+You only need to edit the configfile to your own likings:  
 `cd .albumidentify`  
 `cp albumidentifyrc.dist ~/.albumidentifyrc`  
 `nano ~/.albumidentifyrc`  
