@@ -1,0 +1,23 @@
+
+Short Beets-setup-guide for ubuntu:  
+`sudo apt-get install python-dev python-setuptools python-pip`  
+`git clone https://github.com/sampsyo/beets.git .beets`  
+`cd .beets`  
+`python setup.py install`  
+
+Create the file .beetsconfig (nano ~/.beetsconfig) in your homedirectory and write at least the next lines in it:  
+`[beets]`  
+`directory: /path/to/where/you/keep/your/music`  
+`library: /.beets/data/musiclibrary.blb`   
+
+Setup is done. Now you need a postprocessingscript. I suck @ python, so I've done it in bash.  
+
+Create Headphones2Beets.sh in your postprocessingdirectory and add the following lines to it:  
+`#!/usr/bin/env bash`   
+`#`  
+`beet import $1`  
+
+After that 'sudo chmod +x Headphones2Beets.sh' and you are good to go. 
+Just make sure you set it as script on the category in Sabnzbd that Headph ones sends nzb's to.
+
+
