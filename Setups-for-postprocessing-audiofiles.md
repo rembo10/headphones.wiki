@@ -1,4 +1,5 @@
-###Short Beets-setup-guide for ubuntu:  
+###Short Beets-setup-guide for ubuntu:
+  
 `sudo apt-get install python-dev python-setuptools python-pip`  
 `git clone https://github.com/sampsyo/beets.git .beets`  
 `cd .beets`  
