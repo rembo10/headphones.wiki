@@ -5,9 +5,11 @@ You can import all your favorite artists from iTunes, and keep an eye out for an
 It can be configured to work with a few search providers, including NZBMatrix, NZBs.org and Newznab servers. Just enter your account details and you're ready to go.
 
 Installation is just as easy, just download it, and run "python headphones.py" (you can add a -q or -d in there to daemonize the app)
+
+
   
-  
-#Guides
+##Guides
+[[Installation]]
 [[Install as a daemon]]  
 [[Setups for postprocessing audiofiles]]
 
