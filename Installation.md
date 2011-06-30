@@ -15,7 +15,7 @@ _These guides assume you have python installed allready._
 3. Open a terminal (in /Applications/Utilities)
 4. Type: cd and drag the extracted Headphones-folder into the terminal.
 5. Type: python headphones.py
-6. Headphones will be loaded in your browser or listening @ http://localhost:8181.
+6. Headphones will be loaded in your browser or listening @ http://localhost:8181.  
 _7. Auto startup? (don't know for mac, please edit)_
 
 
