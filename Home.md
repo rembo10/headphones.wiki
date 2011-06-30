@@ -16,8 +16,8 @@ Installation is just as easy, just download it, and run "python headphones.py" (
 
 
 ## External links about Headphones
-[Sabnzbd forum](http://forums.sabnzbd.org/index.php?PHPSESSID=3p14d530j0k0ugdln10o61c615&topic=6486.0)  
-[Total HTPC](http://www.totalhtpc.com/headphones-sickbeard-for-music/)  
-[Tweakblogs](http://mar2zz.tweakblogs.net/blog/6704/headphones.html)   
-[XBMC forum](http://forum.xbmc.org/showthread.php?t=103688)  
+[Sabnzbd forum](http://forums.sabnzbd.org/index.php?PHPSESSID=3p14d530j0k0ugdln10o61c615&topic=6486.0)_Discussion_  
+[Total HTPC](http://www.totalhtpc.com/headphones-sickbeard-for-music/)_How to_  
+[Tweakblogs](http://mar2zz.tweakblogs.net/blog/6704/headphones.html)_How to (dutch)_   
+[XBMC forum](http://forum.xbmc.org/showthread.php?t=103688)_Discussion_  
  
