@@ -17,8 +17,9 @@ _These guides assume you have python installed allready._
 5. Type: python headphones.py
 6. Headphones will be loaded in your browser or listening @ http://localhost:8181.  
 7. To force Heaphones to launch at startup create a text file named com.headphones.headphones.plist 
-8. Paste the code below into it. NOTE: you will have to adjust the path /Applications/Headphones/headphones.py to reflect your installation.
+8. Paste the code below into it. NOTE: you will have to adjust the path /Applications/Headphones/headphones.py to reflect your installation.  
 9. Save file in ~/Library/LaunchAgents/com.headphones.headphones.plist   where ~ is your home directory. Do NOT save it in /System/Library or /Library as Headphones will launch as root. 
+  
 
 
         <?xml version="1.0" encoding="UTF-8"?>  
