@@ -20,23 +20,24 @@ _These guides assume you have python installed allready._
 8. Paste the code below into it. NOTE: you will have to adjust the path /Applications/Headphones/headphones.py to reflect your installation.
 9. Save file in ~/Library/LaunchAgents/com.headphones.headphones.plist   where ~ is your home directory. Do NOT save it in /System/Library or /Library as Headphones will launch as root. 
 
-`<?xml version="1.0" encoding="UTF-8"?>`  
-`<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">`  
-`<plist version="1.0">`  
-`<dict>`  
-`  <key>Label</key>`  
-`  <string>com.headphones.headphones</string>`  
-`  <key>ProgramArguments</key>`  
-`  <array>`  
-`      <string>/usr/bin/python</string>`  
-`       <string>/Applications/Headphones/headphones.py</string>`  
-`       <string>-q</string>`  
-`       <string>-d</string>`  
-`  </array>`  
-`  <key>RunAtLoad</key>`  
-`  <true/>`  
-`</dict>`  
-`</plist>`   
+
+        <?xml version="1.0" encoding="UTF-8"?>  
+        <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">  
+        <plist version="1.0">  
+        <dict>  
+          <key>Label</key>  
+          <string>com.headphones.headphones</string>  
+          <key>ProgramArguments</key>  
+          <array>  
+              <string>/usr/bin/python</string>  
+               <string>/Applications/Headphones/headphones.py</string>  
+               <string>-q</string>  
+               <string>-d</string>  
+          </array>  
+          <key>RunAtLoad</key>  
+          <true/>  
+        </dict>  
+        </plist>     
 
 ## Linux (terminal-install)
 1. Install git (e.g. apt-get install git-core)
