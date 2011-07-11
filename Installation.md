@@ -1,4 +1,4 @@
-_These guides assume you have python installed allready._
+_These guides assume you have python installed allready._ Make sure you also have Cheetah installed (http://www.cheetahtemplate.org/).
 
 ## Windows
 
