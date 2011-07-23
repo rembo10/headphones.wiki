@@ -35,10 +35,12 @@ Enter your servers retention in the last box and scroll down to the next section
 
 ### Search Providers
 ![Search Providers](http://img856.imageshack.us/img856/9828/screenshot20110722at603.png)
+
 Enter all your relevant search providers information here. Make sure to check the boxes for the providers you want to use. If you're using Newznab, enter the hostname such as 'http://nzb.su'
 
 ### Quality & Post Processing
 ![Quality and Post Processing](http://img263.imageshack.us/img263/9828/screenshot20110722at603.png)
+
 There are four options for album quality choice when downloading:
 
 1. Highest Quality excluding Lossless: This option will download the highest quality mp3 versions of the albums you want.
