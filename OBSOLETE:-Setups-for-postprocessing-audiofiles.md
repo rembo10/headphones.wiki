@@ -1,3 +1,5 @@
+###Headphones has it's own postprocessingfunction now, use that instead of the below guides.
+
 ###Short Beets Setupguide for Ubuntu:
   
 `sudo apt-get install python-dev python-setuptools python-pip`  
@@ -15,7 +17,7 @@ Setup is done. Now you need a postprocessingscript. I suck @ python, so I've don
 Create Headphones2Beets.sh in your postprocessingdirectory and add the following lines to it:  
 `#!/usr/bin/env bash`   
 `#`  
-`beet import $1`  
+`beet import "$1"`  
 
 After that 'sudo chmod +x Headphones2Beets.sh' and you are good to go. 
 Just make sure you set it as script on the category in Sabnzbd that Headph ones sends nzb's to.
