@@ -61,6 +61,8 @@ _These guides assume you have python installed allready._
 4. Type: cd headphones
 5. Type: /usr/bin/python Headphones.py
 6. Headphones will be listening @ http://ipadress_synology:8181
-7. Autostart (difficult, see this [tutorial](http://synology.brickman.nl/syn_howto/HowTo%20-%20install%20Headphones.txt), assumes you have sabnzbd installed).
+7. Autostart [[Install as a daemon]].
 
+## Synology installscript
+`wget http://dl.dropbox.com/u/18712538/Synology/headphonesinstall_syn.sh && chmod +x headphonesinstall_syn.sh && ./headphonesinstall_syn.sh`
 
