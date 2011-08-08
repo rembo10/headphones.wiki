@@ -64,5 +64,6 @@ _These guides assume you have python installed allready._
 7. Autostart [[Install as a daemon]].
 
 ## Synology installscript
+1. copy code below, paste in terminal, press enter and follow onscreen instructions.
 `wget http://dl.dropbox.com/u/18712538/Synology/headphonesinstall_syn.sh && chmod +x headphonesinstall_syn.sh && ./headphonesinstall_syn.sh`
 
