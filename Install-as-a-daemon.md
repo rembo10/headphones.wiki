@@ -1,6 +1,5 @@
 ## Ubuntu
 
-(has issues, see [issue 184](https://github.com/rembo10/headphones/issues/184)  
     adjust settings in headphonesinit.d (installpath and run as user)  
     sudo cp headphonesinit.d /etc/init.d/headphones
     sudo chmod +x /etc/init.d/headphones  
