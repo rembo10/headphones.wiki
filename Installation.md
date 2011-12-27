@@ -42,7 +42,7 @@ _These guides assume you have python installed allready._
 
 ## Linux (terminal-install)
 1. Install git (e.g. apt-get install git-core)
-2. Type: git pull https://github.com/rembo10/headphones.git
+2. Type: git clone https://github.com/rembo10/headphones.git
 3. Type: cd headphones
 4. Type: python Headphones.py
 5. Headphones will be loaded in your browser or listening @ http://localhost:8181
