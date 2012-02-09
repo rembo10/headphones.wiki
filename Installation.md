@@ -1,4 +1,4 @@
-_These guides assume you have python installed allready._
+_These guides assume you have python installed already._
 
 ## Windows
 
