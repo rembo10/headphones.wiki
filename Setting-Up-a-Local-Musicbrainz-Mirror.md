@@ -2,13 +2,13 @@
 
 This guide will show you how to set up your own local musicbrainz mirror from scratch, optionally using nginx as the frontend, although this is probably not necessary if your only connecting to it from a few machines.
 
-It assumes you'll be using Debian Linux, but you can substitute most of the apt-get commands with your package manager of choice.
+It assumes you'll be using Debian Linux (also tested on Ubuntu Server 11.04), but you can substitute most of the apt-get commands with your package manager of choice.
 
 The official install guide from musicbrainz can be found here: [https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL](https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL)
 
 ## Prerequisites
 
-1. UNIX-based operating system (here we'll be using Debian 6.0)
+1. UNIX-based operating system (here we'll be using Debian 6.0 or Ubuntu Server 11.04)
 2. Git
 3. Perl (at least v5.0)
 4. PostgreSQL (using v8.4 here but replace the version below with the latest available for your distro)
