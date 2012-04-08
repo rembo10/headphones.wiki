@@ -109,16 +109,25 @@ and stick this line in at the end:
 ## Using nginx as the frontend
 
 (0. Stop the server if it's already running)
+
 1. cd into '/home/musicbrainz/musicbrainz-server/admin/nginx'
+
 2. copy mbserver-rewrites.conf and nginx.conf into /etc/nginx
 (in nginx.conf, you can edit worker_processes to match the number of cores you have)
+
 3. copy 001-musicbrainz & 002-beta into /etc/nginx/sites-available
+
 4. Edit either 001-musicbrainz or 002-beta (whichever you prefer - I'm using 002-beta which uses a unix socket, whereas 001-musicbrainz uses a TCP socket to communicate with plack) to point to the correct root directory, since by default 002-beta uses a different musicbrainz-server directory
+
 5. Symlink whichever config you decided to use into /etc/nginx/sites-enabled
+
 6. Restart nginx
+
 7. cd into /home/musicbrainz/musicbrainz-server and start plack:
+
 for 001-musicbrainz: 'carton exec -- plackup -s FCGI --listen :55901'
 for 002-beta: 'carton exec -- plackup -Ilib -s FCGI --listen fcgi.socket'
+
 (make sure the port matches 001-musicbrainz or the location of fcgi.socket matches 002-beta, depending on which on you're using)
 
 That's it!
