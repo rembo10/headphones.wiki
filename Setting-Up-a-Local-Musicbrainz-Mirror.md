@@ -4,7 +4,7 @@ This guide will show you how to set up your own local musicbrainz mirror from sc
 
 It assumes you'll be using Debian Linux, but you can substitute most of the apt-get commands with your package manager of choice.
 
-The official install guide from musicbrainz can be found here: https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL
+The official install guide from musicbrainz can be found here: [https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL](https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL)
 
 ## Prerequisites
 
@@ -61,13 +61,14 @@ For IPv4/IPv6 local connections, you can make the same changes.
 4. Create the database:
 `carton exec ./admin/InitDb.pl -- --createdb --clean`
 
-5. Grab the latest dumps from: ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/
-        "To get going, you need at least the mbdump.tar.bz2,
-        mbdump-editor.tar.bz2 and mbdump-derived.tar.bz2 archives, but you can
-        grab whichever dumps suit your needs. Assuming the dumps have been
-        downloaded to /tmp/dumps/ you can import them with:
+5. Grab the latest dumps from: [ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/](ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/)
 
-            carton exec ./admin/InitDb.pl -- --createdb --import /tmp/dumps/mbdump*.tar.bz2 --echo
+>        "To get going, you need at least the mbdump.tar.bz2,
+>        mbdump-editor.tar.bz2 and mbdump-derived.tar.bz2 archives, but you can
+>        grab whichever dumps suit your needs. Assuming the dumps have been
+>        downloaded to /tmp/dumps/ you can import them with:
+>
+>            carton exec ./admin/InitDb.pl -- --createdb --import /tmp/dumps/mbdump*.tar.bz2 --echo
 
 6. Start the server!
 Just run:
