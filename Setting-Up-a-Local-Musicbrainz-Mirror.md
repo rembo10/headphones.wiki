@@ -22,21 +22,23 @@ To grab all the prerequisites in one go, issue this command:
 
 1.) Set up a musicbrainz user with a home in /home/musicbrainz:
 
-`sudo mkdir /home/musicbrainz`
+`adduser musicbrainz`
+
+`su musicbrainz`
 
 2.) Git clone the latest musicbrainz-server:
 
 `cd /home/musicbrainz`
 
-`sudo git clone git://git.musicbrainz.org/musicbrainz-server.git musicbrainz-server`
+`git clone git://git.musicbrainz.org/musicbrainz-server.git musicbrainz-server`
 
 `cd musicbrainz-server`
 
 3) Modify DBDefs.pm to run as a slave:
 
-`sudo cp lib/DBDefs.pm.default lib/DBDefs.pm`
+`cp lib/DBDefs.pm.default lib/DBDefs.pm`
 
-`sudo nano lib/DBDefs.pm`
+`nano lib/DBDefs.pm`
 
 Under "Directories", set MB_SERVER_ROOT to /home/musicbrainz/musicbrainz-server
 
