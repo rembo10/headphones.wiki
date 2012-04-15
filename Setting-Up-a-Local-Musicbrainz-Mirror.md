@@ -208,9 +208,9 @@ Edit postgresql.conf:
 
 Edit pg_hba.conf:
 
-`# "local" is for Unix domain socket connections only
-local   all         all                               trust`
-_
+` # "local" is for Unix domain socket connections only
+local   all         all                               trust `
+
 
 >         # in pg_hba.conf (Note: The order of lines is important!):
 >         local    musicbrainz_db    musicbrainz    ident    mb_map
