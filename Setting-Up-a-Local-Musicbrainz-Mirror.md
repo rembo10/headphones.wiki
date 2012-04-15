@@ -1,230 +1,295 @@
-## Introduction
+# Installing a Local Musicbrainz Mirror
 
-This guide will show you how to set up your own local musicbrainz mirror from scratch, optionally using nginx as the frontend, although this is probably not necessary if your only connecting to it from a few machines.
+This guide will show you how to set up a local musicbrainz mirror on a Debian-based Linux distro. Although untested, you can probably get it up and running on other Linux distros - usually just by pulling in the required packages using your distro's package manager.
 
-It assumes you'll be using Debian Linux (also tested on Ubuntu Server 11.04), but you can substitute most of the apt-get commands with your package manager of choice.
+The following is pulled from the official guide at: [https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL](https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL) with some notes on some error-prone parts.
 
-The official install guide from musicbrainz can be found here: [https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL](https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL)
+Also see: [http://pastebin.com/raw.php?i=a99EqPzb](http://pastebin.com/raw.php?i=a99EqPzb) for a more condensed version of the steps involved.
 
-Also see `http://pastebin.com/raw.php?i=a99EqPzb`
+> Installing the MusicBrainz Server
+> =================================
 
-## Prerequisites
+> The MusicBrainz Server is the web frontend to the MusicBrainz Database, and is
+> accessible at http://musicbrainz.org.
 
-1. UNIX-based operating system (here we'll be using Debian 6.0 or Ubuntu Server 11.04)
-2. Git
-3. Perl (at least v5.0)
-4. PostgreSQL (using v8.4 here but replace the version below with the latest available for your distro)
-5. Memcached
+> This document explains the steps necessary to setup your own MusicBrainz Server.
+> If you require any assistance with these instructions, please feel free to
+> contact us via the information given at the bottom of this document.
 
-To grab all the prerequisites in one go, issue this command:
+> Prerequisites
+> -------------
 
-`sudo apt-get install build-essential git-core libssl-dev libxml2-dev libpq-dev libexpat1-dev libdb-dev memcached libexpat-dev postgresql-8.4 postgresql-server-dev-8.4 postgresql-contrib liblocal-lib-perl libossp-uuid-perl libicu-dev`
+> 1)  A Unix based operating system
 
-## Installation and Setup
+>     The MusicBrainz development team uses a mix of Ubuntu and Debian, but Mac OS
+>     X will work just fine, if you're prepared to potentially jump through some
+>     hoops. If you are running Windows we recommend you set up a Ubuntu virtual
+>     machine.
 
-1.) Set up a musicbrainz user with a home in /home/musicbrainz:
+>     This document will assume you are using Ubuntu for its instructions.
 
-`sudo adduser musicbrainz`
+> 2)  Perl (at least version 5.10.1)
 
-`su musicbrainz`
+>     Perl comes bundled with most Linux operating systems, you can check your
+>     installed version of Perl with:
 
-2.) Git clone the latest musicbrainz-server:
+>         perl -v
 
-`cd /home/musicbrainz`
+> 3)  PostgreSQL (at least version 8.4)
 
-`git clone git://git.musicbrainz.org/musicbrainz-server.git musicbrainz-server`
+>     PostgreSQL is required, along with its development libraries. To install
+>     using packages run the following, replacing 8.x with the latest version.
 
-`cd musicbrainz-server`
+>         sudo apt-get install postgresql-8.x postgresql-server-dev-8.x postgresql-contrib
 
-3) Modify DBDefs.pm to run as a slave:
+>     Alternatively, you may compile PostgreSQL from source, but then make sure to
+>     also compile the cube extension found in contrib/cube. The database import
+>     script will take care of installing that extension into the database when it
+>     creates the database for you.
 
-`cp lib/DBDefs.pm.default lib/DBDefs.pm`
+> 4)  Git
 
-`sudo nano lib/DBDefs.pm`
+>     The MusicBrainz development team uses Git for their DVCS. To install Git,
+>     run the following:
 
-Under "Directories", set MB_SERVER_ROOT to /home/musicbrainz/musicbrainz-server
-
-Under "What type of server is this?", set REPLICATION_TYPE to { RT_SLAVE }
-
-Under "Server Settings" Set DB_STAGING_SERVER to 0
-
-**Note**: To save the edited file simply hit Ctrl + x. Then hit the "y" key and then hit the enter key to save it.
-
-4.) Install carton:
-
-`sudo cpan Carton`
-
-**Note**: You are going to get asked a few questions (dozens) along the way.
-
-Just hit the ENTER key to continue. That is the same as answering YES to every question.
-
-You are going to be building some required dependencies and in a moment you will install them.
-
-5.) Install dependencies:
-
-`sudo carton install --deployment`
-
-`sudo carton install DBD::Pg`
-
-**Note**: Don't worry about these messages:
-
-> Found conflicting versions for package 'inc::Module::Install'
->   inc/Module/Install.pm (1.04)
->   Module/Install.pm (0)
-
-> Found conflicting versions for package 'inc::Module::Install::DSL'
->   inc/Module/Install/DSL.pm (1.04)
->   Module/Install/DSL.pm (0)
-
-> ! Couldn't find module or a distribution Catalyst::Plugin::ErrorCatcher~v0.0.8.8 ()
-
-> ! Couldn't find module or a distribution DBD::Pg~v2.18.0 ()
-
-> Installing modules failed
+>         sudo apt-get install git-core
 
 
+> 5)  Memcached
+
+>     By default the MusicBrainz server requires a Memcached server running on the
+>     same server with default settings.  You can change the memcached server name
+>     and port or configure other datastores in lib/DBDefs.pm.
 
 
-# Create the database:
+> Server configuration
+> --------------------
 
-1.) Install PostgreSQL Extensions:
+> 1)  Download the source code.
 
-`cd postgresql-musicbrainz-unaccent`
+>         git clone git://git.musicbrainz.org/musicbrainz-server.git
+>         cd musicbrainz-server
 
-`sudo make`
+> 2)  Modify the server configuration file.
 
-`sudo make install`
+>         cp lib/DBDefs.pm.default lib/DBDefs.pm
 
-`cd ..`
+>     Fill in the appropriate values for MB_SERVER_ROOT and WEB_SERVER.
 
-2.) Build collate extension:
+>     Determine what type of server this will be using REPLICATION_TYPE:
 
-`cd postgresql-musicbrainz-collate`
+_(NOTE: If you're just going to be using this as a Headphones mirror, you can set it as RT_SLAVE)_
 
-`sudo make`
+>     a) RT_SLAVE (mirror server)
 
-`sudo make install`
+>        A mirror server will always be in sync with the master database at
+>        http://musicbrainz.org by way of an hourly replication packet. Mirror
+>        servers do not allow any local editing, after the initial data import the
+>        only changes allowed will be to load the next replication packet in turn.
 
-`cd ..`
+>        Mirror servers will have their WikiDocs automatically kept up to date.
 
-3.) Set up PostgreSQL authentication:
+>        If you are not setting up a mirror server for development purposes, make
+>        sure to set DB_STAGING_SERVER to 0.
 
-Edit pg_hba.conf to allow all local connections:
+>     b) RT_STANDALONE
 
-`sudo nano /etc/postgresql/8.4/main/pg_hba.conf`
+>        A stand alone server is recommended if you are setting up a server for
+>        development purposes. They do not accept the replication packets and will
+>        require manually importing a new database dump in order to bring it up to
+>        date with the master database.  Local editing is available, but keep in
+>        mind that none of your changes will be pushed up to
+>        http://musicbrainz.org.
 
-At the end of the file, under `# TYPE  DATABASE     USER    CIDR-ADDRESS     METHOD` add:
+>        Stand alone servers will need to manually download and update their
+>        WikiDoc transclusion table:
 
-`#  allow all local connections
+>             wget -O root/static/wikidocs/index.txt http://musicbrainz.org/static/wikidocs/index.txt
+
+
+> Installing Perl dependencies
+> ----------------------------
+
+> The fundamental thing that needs to happen here is all the dependency Perl
+> modules get installed, somewhere where your server can find them. There are many
+> ways to make this happen, and the best choice will be very
+> site-dependent. MusicBrainz ships with support for Carton, a Perl package
+> manager, which will allow you to have the exact same dependencies as our
+> production servers. Carton also manages everything for you, and lets you avoid
+> polluting your system installation with these dependencies.
+
+> Below outlines how to setup MusicBrainz server with Carton.
+
+
+> 1)  Prerequisities
+
+>     Before you get started you will actually need to have Carton installed as
+>     MusicBrainz does not yet ship with an executable. There are also a few
+>     development headers that will be needed when installing dependencies. Run
+>     the following steps as a normal user on your system.
+
+>         sudo apt-get install libxml2-dev libpq-dev libexpat1-dev libdb-dev memcached
+
+_(NOTE: In order to install all the Carton dependencies, all of these packages are required: build-essential git-core libssl-dev libxml2-dev memcached libexpat-dev postgresql-8.4 postgresql-server-dev-8.4 postgresql-contrib liblocal-lib-perl libossp-uuid-perl)_
+
+>         sudo cpan Carton
+
+>     NOTE: This installs Carton at the system level, if you prefer to install
+>     this in your home directory, use http://search.cpan.org/perldoc?local::lib .
+
+> 2)  Install dependencies
+
+>     To install the dependencies for MusicBrainz server, first make sure you are
+>     in the MusicBrainz source code directory and run the following:
+
+>         carton install --deployment
+
+>     Note that if you've previously used this command in the musicbrainz folder it
+>     will not always upgrade all packages to their correct version.  If you're
+>     having trouble running musicbrainz, run "rm -rf local" in the musicbrainz
+>     directory to remove all packages previously installed by carton, and then run
+>     the above step again.
+
+
+> Creating the database
+> ---------------------
+
+> 1)  Install PostgreSQL Extensions
+
+>     Before you start, you need to install the PostgreSQL Extensions on your
+>     database server. To build the musicbrainz_unaccent extension run these
+>     commands:
+
+>         cd postgresql-musicbrainz-unaccent
+>         make
+>         sudo make install
+>         cd ..
+
+>     To build our collate extension you will need libicu and it's development
+>     files, to install these run:
+
+>         sudo apt-get install libicu-dev
+
+>     With libicu installed, you can build and install the collate extension by
+>     running:
+
+>         cd postgresql-musicbrainz-collate
+>         make
+>         sudo make install
+>         cd ..
+
+>     Note: If you are using Ubuntu 11.10, the collate extension currently does
+>     not work with gcc 4.6 and needs to be built with an older version such as
+>     gcc 4.4. To do this, run "sudo apt-get install gcc-4.4" and then run the
+>     following:
+
+>         cd postgresql-musicbrainz-collate
+>         CC=gcc-4.4 make -e
+>         sudo make install
+>         cd ..
+
+
+> 2)  Setup PostgreSQL authentication
+
+>     For normal operation, the server only needs to connect from one or two OS
+>     users (whoever your web server / crontabs run as), to one database (the
+>     MusicBrainz Database), as one PostgreSQL user. The PostgreSQL database name
+>     and user name are given in DBDefs.pm (look for the "READWRITE" key).  For
+>     example, if you run your web server and crontabs as "www-user", the
+>     following configuration recipe may prove useful:
+
+_(NOTE: On Debian 6.0, with PostgreSQL 8.4, you'll find the pg_hba.conf file in /etc/postgresql/8.4/main . Instead of only allowing the user musicbrainz to access the database, you can allow all local connections, and make sure postgres only listens on localhost:
+
+In /etc/postgresql/8.4/main:
+
+Edit postgresql.conf:
+
+`listen_addresses = 'localhost'  `
+
+Edit pg_hba.conf:
+
+`# "local" is for Unix domain socket connections only
 local   all         all                               trust`
+_
 
-**Note**: To save the edited file simply hit Ctrl + x. Then hit the "y" key and then hit the enter key to save it.
+>         # in pg_hba.conf (Note: The order of lines is important!):
+>         local    musicbrainz_db    musicbrainz    ident    mb_map
 
-For IPv4/IPv6 local connections, you can make the same changes.
+>         # in pg_ident.conf:
+>         mb_map    www-user    musicbrainz
 
-4.) Download the latest dump:
+>     Alternatively, if you are running a server for development purposes and
+>     don't require any special access permissions, the following configuration in
+>     pg_hba.conf will suffice (make sure to insert this line before any other
+>     permissions):
 
-We are first going to create a dumps directory. And then we will download the latest dump into the dumps directory.
-
-`mkdir dumps`
-
-`cd dumps`
-
-Now we need to grab the latest dumps from: [ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/](ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/)
-
-Notice the latest build and then download the latest files.
-
-For example you can use:
-
-`wget -r -nd ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/20120414-001543/`
-
-**Note**: The above command is an example, be sure to change the url to the latest build.
-
-5.) Create the database:
-
-`sudo su`
-
-`su - postgres`
-
-`createuser -d -a -P musicbrainz`
-
-`createdb musicbrainz_db`
-
-`psql -c "CREATE LANGUAGE plpgsql"`
-
-`cd /home/musicbrainz/musicbrainz-server`
-
-`carton exec -- ./admin/InitDb.pl -- --createdb --import /home/musicbrainz/dumps/mbdump*.tar.bz2 --echo`
-
-6.) Start the server!
-
-Just run:
-
-`carton exec -- plackup -Ilib -r`
-
-Visiting http://127.0.0.1:5000 should bring up the mirror.
-
-## Set up Headphones to access your local mirror
-
-This part is easy :-)
-
-Just select "custom" as your musicbrainz mirror on the config page and enter in "localhost" (if the server is running on your machine), or the ip address if it is on another machine, and the correct port (5000 by default).
-
-You can change the sleep interval between requests - for example musicbrainz.org requires a 1 second sleep between requests, but if it's your local machine you can lower this to 0.
-
-Hit 'Save Changes' and Headphones will start using your local mirror!
+>         local   all    all    trust
 
 
-### Post-Installation Notes
+> 3)  Create the databases
 
-1.) You'll want to grab hourly updates from musicbrainz, which requires setting up a cron job to run, 10 minutes past the hour:
+>     You have two options when it comes to databases. You can either opt for a
+>     clean database with just the schema (useful for developers with limited disk
+>     space), or you can import a full database dump.
 
-`carton exec -- ./admin/replication/LoadReplicationChanges`
+>     a)  Use a clean database
 
-2.) A handy script by Munger at #musicbrainz-devel on freenode allows you to start/stop the server and run hourly replication changes:
+>         To use a clean database, all you need to do is run:
 
-http://paste.pocoo.org/raw/555245/
+>             carton exec ./admin/InitDb.pl -- --createdb --clean
 
-Save it as /usr/bin/mbcontrol (chmod a+x to make it executable)
-Usage:
-mbcontrol start (start the server)
-mbcontrol stop (stop the server)
-mbcontrol hourly (load the replication changes)
+>     b)  Import an NGS database dump
 
-To have in run as a cronjob every hour, you can run:
-`crontab -e`
-and stick this line in at the end:
-`10 * * * * /usr/bin/mbcontrol hourly`
-(This will make it run 10 minutes past every hour)
+>         The easiest way to import the database is to use a database dump.  These
+>         dumps are provided twice a week and are available here:
+
+>             ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/
+
+>         To get going, you need at least the mbdump.tar.bz2,
+>         mbdump-editor.tar.bz2 and mbdump-derived.tar.bz2 archives, but you can
+>         grab whichever dumps suit your needs. Assuming the dumps have been
+>         downloaded to /tmp/dumps/ you can import them with:
+
+>             carton exec ./admin/InitDb.pl -- --createdb --import /tmp/dumps/mbdump*.tar.bz2 --echo
+
+>         --echo just gives us a bit more feedback in case this goes wrong, you
+>         may leave it off. Remember to change the paths to your mbdump*.tar.bz2
+>         files, if they are not in /tmp/dumps/.
 
 
-## Using nginx as the frontend
+>     NOTE: on a fresh postgresql install you may see the following error:
 
-**Note**: Stop the server if it's already running
+>         CreateFunctions.sql:33: ERROR:  language "plpgsql" does not exist
 
-1. cd '/home/musicbrainz/musicbrainz-server/admin/nginx'
+>     To resolve that login to postgresql with the "postgres" user (or any other
+>     postgresql user with SUPERUSER privileges) and load the "plpgsql" language
+>     into the database with the following command:
 
-2. copy mbserver-rewrites.conf and nginx.conf into /etc/nginx
-(in nginx.conf, you can edit worker_processes to match the number of cores you have)
+>         postgres=# CREATE LANGUAGE plpgsql;
 
-3. copy 001-musicbrainz & 002-beta into /etc/nginx/sites-available
 
-4. Edit either 001-musicbrainz or 002-beta (whichever you prefer - I'm using 002-beta which uses a unix socket, whereas 001-musicbrainz uses a TCP socket to communicate with plack) to point to the correct root directory, since by default 002-beta uses a different musicbrainz-server directory
+> Starting the server
+> ------------------
 
-5. Symlink whichever config you decided to use into /etc/nginx/sites-enabled
+> 1)  Start the development server
 
-6. Restart nginx
+>     You should now have everything ready to run the development server!
 
-7. cd into /home/musicbrainz/musicbrainz-server and start plack:
+>     The development server is a lightweight HTTP server that gives good debug
+>     output and is much more convenient than having to set up a standalone
+>     server. Just run:
 
-for 001-musicbrainz:
+>         carton exec -- plackup -Ilib -r
 
-'carton exec -- plackup -s FCGI --listen :55901'
+>     Visiting http://your.machines.ip.address:5000 should now present you with
+>     your own running instance of the MusicBrainz Server.
 
-for 002-beta:
+> 2)  Troubleshooting
 
-'carton exec -- plackup -Ilib -s FCGI --listen fcgi.socket'
+>     If you have any difficulties, please feel free to contact ocharles or warp
+>     in #musicbrainz-devel on irc.freenode.net, or email the developer mailing
+>     list at musicbrainz-devel [at] lists.musicbrainz.org.
 
-(make sure the port matches 001-musicbrainz or the location of fcgi.socket matches 002-beta, depending on which on you're using)
+>     If you find any bugs, please report them on http://tickets.musicbrainz.org.
 
-That's it!
+>     Good luck, and happy hacking!
