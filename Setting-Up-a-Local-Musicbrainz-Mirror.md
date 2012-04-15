@@ -209,6 +209,7 @@ Edit postgresql.conf:
 Edit pg_hba.conf:
 
 ` # "local" is for Unix domain socket connections only
+
 local   all         all                               trust `
 
 
