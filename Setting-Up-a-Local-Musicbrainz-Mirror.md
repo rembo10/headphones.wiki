@@ -213,7 +213,9 @@ Edit pg_hba.conf:
 
 ` # "local" is for Unix domain socket connections only`
 
-`local   all         all                               trust `
+`local all  all  trust `
+
+`host all all 127.0.0.1/32 trust`
 
 
 >         # in pg_hba.conf (Note: The order of lines is important!):
