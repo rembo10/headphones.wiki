@@ -65,6 +65,9 @@ Also see: [http://pastebin.com/raw.php?i=a99EqPzb](http://pastebin.com/raw.php?i
 > Server configuration
 > --------------------
 
+_(Note: The recommended way to set this up is to create a musicbrainz user with a home in /home/musicbrainz. You can do this on Debian by running: "adduser musicbrainz" which will automatically set up the home directory in /home/musicbrainz. You can then switch to this user by running "su musicbrainz" and then "cd ~" and following the steps below. You'll need to add musicbrainz to the sudoers file so you can run sudo commands (edit the sudoers file by running "visudo" and adding the musicbrainz user under # User privilege specification
+musicbrainz    ALL=(ALL) ALL)_
+
 > 1)  Download the source code.
 
 >         git clone git://git.musicbrainz.org/musicbrainz-server.git
