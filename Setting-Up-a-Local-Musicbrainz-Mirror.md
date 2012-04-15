@@ -6,6 +6,8 @@ It assumes you'll be using Debian Linux (also tested on Ubuntu Server 11.04), bu
 
 The official install guide from musicbrainz can be found here: [https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL](https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL)
 
+Also see `http://pastebin.com/raw.php?i=a99EqPzb`
+
 ## Prerequisites
 
 1. UNIX-based operating system (here we'll be using Debian 6.0 or Ubuntu Server 11.04)
@@ -22,7 +24,7 @@ To grab all the prerequisites in one go, issue this command:
 
 1.) Set up a musicbrainz user with a home in /home/musicbrainz:
 
-`adduser musicbrainz`
+`sudo adduser musicbrainz`
 
 `su musicbrainz`
 
@@ -38,11 +40,13 @@ To grab all the prerequisites in one go, issue this command:
 
 `cp lib/DBDefs.pm.default lib/DBDefs.pm`
 
-`nano lib/DBDefs.pm`
+`sudo nano lib/DBDefs.pm`
 
 Under "Directories", set MB_SERVER_ROOT to /home/musicbrainz/musicbrainz-server
 
 Under "What type of server is this?", set REPLICATION_TYPE to { RT_SLAVE }
+
+Under "Server Settings" Set DB_STAGING_SERVER to 0
 
 **Note**: To save the edited file simply hit Ctrl + x. Then hit the "y" key and then hit the enter key to save it.
 
@@ -57,7 +61,10 @@ Just hit the ENTER key to continue. That is the same as answering YES to every q
 You are going to be building some required dependencies and in a moment you will install them.
 
 5.) Install dependencies:
+
 `sudo carton install --deployment`
+
+`sudo carton install DBD::Pg`
 
 **Note**: Don't worry about these messages:
 
@@ -104,25 +111,52 @@ You are going to be building some required dependencies and in a moment you will
 
 Edit pg_hba.conf to allow all local connections:
 
-`# TYPE  DATABASE     USER    CIDR-ADDRESS     METHOD`
-`local      all        all                      trust`
+`sudo nano /etc/postgresql/8.4/main/pg_hba.conf`
+
+At the end of the file, under `# TYPE  DATABASE     USER    CIDR-ADDRESS     METHOD` add:
+
+`#  allow all local connections
+local   all         all                               trust`
+
+**Note**: To save the edited file simply hit Ctrl + x. Then hit the "y" key and then hit the enter key to save it.
 
 For IPv4/IPv6 local connections, you can make the same changes.
 
-4.) Create the database:
+4.) Download the latest dump:
 
-`carton exec ./admin/InitDb.pl -- --createdb --clean`
+We are first going to create a dumps directory. And then we will download the latest dump into the dumps directory.
 
-Grab the latest dumps from: [ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/](ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/)
+`mkdir dumps`
 
->        "To get going, you need at least the mbdump.tar.bz2,
->        mbdump-editor.tar.bz2 and mbdump-derived.tar.bz2 archives, but you can
->        grab whichever dumps suit your needs. Assuming the dumps have been
->        downloaded to /tmp/dumps/ you can import them with:
->
->            carton exec ./admin/InitDb.pl -- --createdb --import /tmp/dumps/mbdump*.tar.bz2 --echo
+`cd dumps`
 
-5.) Start the server!
+Now we need to grab the latest dumps from: [ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/](ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/)
+
+Notice the latest build and then download the latest files.
+
+For example you can use:
+
+`wget -r -nd ftp://ftp.musicbrainz.org/pub/musicbrainz/data/fullexport/20120414-001543/`
+
+**Note**: The above command is an example, be sure to change the url to the latest build.
+
+5.) Create the database:
+
+`sudo su`
+
+`su - postgres`
+
+`createuser -d -a -P musicbrainz`
+
+`createdb musicbrainz_db`
+
+`psql -c "CREATE LANGUAGE plpgsql"`
+
+`cd /home/musicbrainz/musicbrainz-server`
+
+`carton exec -- ./admin/InitDb.pl -- --createdb --import /home/musicbrainz/dumps/mbdump*.tar.bz2 --echo`
+
+6.) Start the server!
 
 Just run:
 
