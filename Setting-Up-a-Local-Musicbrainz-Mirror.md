@@ -318,8 +318,11 @@ which will make it executable.
 Run it as the musicbrainz user, making sure you have write access to /var/run/musicbrainz and var/log/musicbrainz.
 
 **Usage:**
+
 mbcontrol start/stop (start and stop the server)
+
 mbcontrol hourly (load the replication changes)
+
 
 To have the script run automatically, you can stick a line into the musicbrainz user's crontab:
 
