@@ -299,3 +299,37 @@ Edit pg_hba.conf:
 >     If you find any bugs, please report them on http://tickets.musicbrainz.org.
 
 >     Good luck, and happy hacking!
+
+# Keeping Your Local Musicbrainz Server Up-to-Date
+To load the replication changes manually, you'll need to run:
+
+`carton exec -- ./admin/replication/LoadReplicationChanges`
+
+Alternatively, you can use the following script which can start/stop the server, and load the replication changes.
+
+[http://paste.pocoo.org/show/555245/](http://paste.pocoo.org/show/555245/)
+
+Save it as "/usr/bin/mbcontrol", and run:
+
+`chmod a+x /usr/bin/mbcontrol`
+
+which will make it executable.
+
+Run it as the musicbrainz user, making sure you have write access to /var/run/musicbrainz and var/log/musicbrainz.
+
+**Usage:**
+mbcontrol start/stop (start and stop the server)
+mbcontrol hourly (load the replication changes)
+
+To have the script run automatically, you can stick a line into the musicbrainz user's crontab:
+
+`crontab -e`
+
+and add this line, which will run "mbcontrol hourly" at 10 minutes past the hour every hour:
+
+`10 * * * * /usr/bin/mbcontrol hourly`
+
+If you have trouble with the script not running, it could be because carton is not in the crontab path. If that's the case, you'll need to specify the path to carton in the mbcontrol script:
+
+`CARTON=/usr/local/bin/carton`
+
