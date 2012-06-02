@@ -308,6 +308,7 @@ To load the replication changes manually, you'll need to run:
 Alternatively, you can use the following script which can start/stop the server, and load the replication changes.
 
 [http://paste.pocoo.org/show/555245/](http://paste.pocoo.org/show/555245/)
+(if that doesn't work try: [http://paste2.org/p/2042937](http://paste2.org/p/2042937))
 
 Save it as "/usr/bin/mbcontrol", and run:
 
