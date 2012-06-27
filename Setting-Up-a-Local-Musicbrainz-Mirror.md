@@ -2,7 +2,7 @@
 
 This guide will show you how to set up a local musicbrainz mirror on a Debian-based Linux distro. Although untested, you can probably get it up and running on other Linux distros - usually just by pulling in the required packages using your distro's package manager.
 
-The following is pulled from the official guide at: [https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL](https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL) with some notes on some error-prone parts.
+The following is pulled from the official guide at: [https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL](https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL.md) with some notes on some error-prone parts.
 
 Also see: [http://pastebin.com/raw.php?i=a99EqPzb](http://pastebin.com/raw.php?i=a99EqPzb) for a more condensed version of the steps involved.
 
