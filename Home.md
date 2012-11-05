@@ -12,6 +12,7 @@ Installation is just as easy, just download it, and run "python headphones.py" (
 [[Usage Guide]] _Configure Headphones, a guide to all config-options available._  
 [[Installation]] _Install Headphones on Windows, Mac, Linux or Synology NAS._  
 [[Install as a daemon]] _Start Headphones as a daemon on *buntu-systems/servers._  
+[[XLD Re Encoding on OSX]] _Set up and configure XLD to re-encode albums on OS X._
  
 
 
