@@ -48,7 +48,6 @@ There are four options for album quality choice when downloading:
 3. Lossless Only: This option will look only look for FLAC versions, and won't download anything less!
 4. Preferred Bitrate: You can set a target bitrate (good for those who like VBR!) and it will find the version of the album that is as close to the right size as possible, based on the duration of the particular album. If you check 'Auto-Detect bitrate', Headphones will try to figure out what bitrate your music collection is in during the next music scan (we'll get to that later)
 
-Post-Processing doesn't work yet so we'll skip that for now.
 
 Enter the full path to where you store your music and you're done! Click 'Save changes', and restart if you made any changes to the Web Interface settings. You may need to point your browser to the new port if you changed that. You may also be prompted for a username and password if you enabled them.
 
