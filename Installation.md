@@ -11,7 +11,7 @@ _These guides assume you have python installed already._
 ## Windows (Easy)
 _Note: You do not need Python!_
 
-1. Download Headphones on http://spotweb.nu/addons
+1. [Download](http://spotweb.nu/addons) Headphones for Windows.
 2. Install Headphones_setup.exe
 3. Done!
 Video: [Install demo](http://spotweb.nu/images/spotweb/media/headphones_installer.mp4) 
