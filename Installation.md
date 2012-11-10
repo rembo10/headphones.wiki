@@ -8,6 +8,13 @@ _These guides assume you have python installed already._
 4. Headphones will be loaded in your browser or listening @ http://localhost:8181.
 5. Create a shortcut to headphones.py and copy that to your startup folder (C:\Documents and Settings\Username\Start Menu\Programs\Startup) to startup Headphones when Windows starts. 
 
+## Windows (Easy)
+_Note: You do not need Python!_
+
+1. Download Headphones on http://spotweb.nu/addons
+2. Install Headphones_setup.exe
+3. Done!
+Video: [Install demo](http://spotweb.nu/images/spotweb/media/headphones_installer.mp4) 
 
 ## Mac OSX
 1. Download Headphones from github: https://github.com/rembo10/headphones/zipball/master
@@ -70,4 +77,3 @@ Terminal install, you need Bootstrap for this!
 ## Synology installscript
 1. copy code below, paste in terminal, press enter and follow onscreen instructions.
 `wget http://dl.dropbox.com/u/18712538/Synology/headphonesinstall_syn.sh && chmod +x headphonesinstall_syn.sh && ./headphonesinstall_syn.sh`
-
