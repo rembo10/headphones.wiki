@@ -51,6 +51,7 @@ _These guides assume you have python installed already._
 ## Ubuntu installscript
 1. copy code below, paste in terminal, press enter and follow onscreen instructions.  
 `wget http://dl.dropbox.com/u/18712538/Headphones/headphonesinstall.sh && sudo chmod +x headphonesinstall.sh && ./headphonesinstall.sh`
+((Link Broken))
 
 
 ## Synology NAS
