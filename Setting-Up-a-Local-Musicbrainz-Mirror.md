@@ -145,6 +145,7 @@ _(NOTE: In order to install all the Carton dependencies, all of these packages a
 >     To install the dependencies for MusicBrainz server, first make sure you are
 >     in the MusicBrainz source code directory and run the following:
 
+>         cat Makefile.PL | grep ^requires > cpanfile
 >         carton install --deployment
 
 >     Note that if you've previously used this command in the musicbrainz folder it
