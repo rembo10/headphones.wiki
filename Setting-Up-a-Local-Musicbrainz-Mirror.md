@@ -131,7 +131,7 @@ _(NOTE: If you're just going to be using this as a Headphones mirror, you can se
 >     development headers that will be needed when installing dependencies. Run
 >     the following steps as a normal user on your system.
 
->         sudo apt-get install libxml2-dev libpq-dev libexpat1-dev libdb-dev memcached
+>         sudo apt-get install libxml2-dev libpq-dev libexpat1-dev libdb-dev memcached libyaml-perl
 
 _(NOTE: In order to install all the Carton dependencies, all of these packages are required: build-essential git-core libssl-dev libxml2-dev memcached libexpat-dev postgresql-8.4 postgresql-server-dev-8.4 postgresql-contrib liblocal-lib-perl libossp-uuid-perl)_
 
