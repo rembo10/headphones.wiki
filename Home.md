@@ -13,7 +13,8 @@ Installation is just as easy, just download it, and run "python headphones.py" (
 [[Installation]] _Install Headphones on Windows, Mac, Linux or Synology NAS._  
 [[Install as a daemon]] _Start Headphones as a daemon on *buntu-systems/servers._  
 [[XLD Re Encoding on OSX]] _Set up and configure XLD to re-encode albums on OS X._  
-[[Setting Up a Local Musicbrainz Mirror]] _Set up your own local musicbrainz server on Debian/Ubuntu._ 
+[[Setting Up a Local Musicbrainz Mirror]] _Set up your own local musicbrainz server on Debian/Ubuntu._
+[[Musicbrainz Mirrors]] _Configure or set-up a Musicbrainz Mirror_ 
 
 
 
