@@ -2,7 +2,7 @@ Headphones is a SABnzbd add-on that automates your music downloading. It's writt
 
 You can import all your favorite artists from iTunes, and keep an eye out for any new albums they might be releasing.
 
-It can be configured to work with a few search providers, including NZBMatrix, NZBs.org and Newznab servers. Just enter your account details and you're ready to go.
+It can be configured to work with a few search providers, including NZBs.org and Newznab servers. Just enter your account details and you're ready to go.
 
 Installation is just as easy, just download it, and run "python headphones.py" (you can add a -q or -d in there to daemonize the app)
 
