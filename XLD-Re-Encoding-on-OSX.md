@@ -1,6 +1,6 @@
 To re-encode using xld during post processing, the latest xld version needs to be installed, download it from here:
 
-http://tmkk.pv.land.to/xld/index_e.html
+http://tmkk.undo.jp/xld/index_e.html
 
 Scroll to the Download section and download the .dmg
 
