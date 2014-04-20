@@ -70,7 +70,7 @@ musicbrainz    ALL=(ALL) ALL)_
 
 > 1)  Download the source code.
 
->         git clone git://git.musicbrainz.org/musicbrainz-server.git
+>         git clone https://github.com/metabrainz/musicbrainz-server.git
 >         cd musicbrainz-server
 
 > 2)  Modify the server configuration file.
@@ -342,4 +342,3 @@ and add this line, which will run "mbcontrol hourly" at 10 minutes past the hour
 If you have trouble with the script not running, it could be because carton is not in the crontab path. If that's the case, you'll need to specify the path to carton in the mbcontrol script:
 
 `CARTON=/usr/local/bin/carton`
-
