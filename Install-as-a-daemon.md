@@ -3,8 +3,8 @@
        cd /opt/headphones
        sudo touch /etc/default/headphones
        Adjust settings in /etc/default/headphones (installpath and run as user)
-       sudo chmod +x init-scripts/init.ubuntu
-       sudo ln -s init-scripts/init.ubuntu /etc/init.d/headphones
+       sudo chmod +x ./init-scripts/init.ubuntu
+       sudo ln -s ./init-scripts/init.ubuntu /etc/init.d/headphones
        (optional) sudo adduser --system --no-create-home headphones
        (optional) sudo chown headphones:nogroup -R /opt/headphones
        sudo update-rc.d headphones defaults  
