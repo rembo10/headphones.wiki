@@ -1,6 +1,6 @@
 ## Ubuntu
        
-       cd ~/headphones
+       cd /opt/headphones
        sudo touch /etc/default/headphones
        Adjust settings in /etc/default/headphones (installpath and run as user)
        sudo chmod +x init-scripts/init.ubuntu
