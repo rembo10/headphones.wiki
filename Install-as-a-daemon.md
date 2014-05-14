@@ -1,11 +1,14 @@
 ## Ubuntu
        
        cd ~/headphones
-       Adjust settings in init.ubuntu (installpath and run as user)  
-       sudo cp init.ubuntu /etc/init.d/headphones
-       sudo chmod +x /etc/init.d/headphones  
+       sudo touch /etc/default/headphones
+       Adjust settings in /etc/default/headphones (installpath and run as user)
+       sudo chmod +x init-scripts/init.ubuntu
+       sudo ln -s /opt/headphones/init.ubuntu /etc/init.d/headphones
+       (optional) sudo adduser --system --no-create-home headphones
+       (optional) sudo chown headphones:nogroup -R /opt/headphones
        sudo update-rc.d headphones defaults  
-       sudo /etc/init.d/headphones start | stop | reload | restart
+       sudo service headphones start | stop | reload | restart
 
 ## Synology  
 
