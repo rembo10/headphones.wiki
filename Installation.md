@@ -1,5 +1,11 @@
 _These guides assume you have python installed already._
 
+## Synology NAS
+
+1. Add the [SynoCommunity package repository](https://synocommunity.com/)
+2. Download and install HeadPhones from the package center
+3. Headphones can be accessed at `http://ipadress_synology:8181`
+
 ## Windows
 
 1. Download Headphones from github: https://github.com/rembo10/headphones/zipball/master
@@ -52,21 +58,3 @@ _These guides assume you have python installed already._
 1. copy code below, paste in terminal, press enter and follow onscreen instructions.  
 `wget http://dl.dropbox.com/u/18712538/Headphones/headphonesinstall.sh && sudo chmod +x headphonesinstall.sh && ./headphonesinstall.sh`
 ((Link Broken))
-
-
-## Synology NAS
-Terminal install, you need Bootstrap for this!
-
-1. Type: ipkg install git
-2. Type: cd /volume1/@appstore
-3. Type: git clone https://github.com/rembo10/headphones.git
-4. Type: cd headphones
-5. Type: /usr/bin/python Headphones.py
-6. Headphones will be listening @ http://ipadress_synology:8181
-7. Autostart [[Install as a daemon]].
-
-[Complete HowTo](http://dl.dropbox.com/u/5653370/syn_howto/HowTo%20-%20install%20Headphones.txt)
-
-## Synology installscript
-1. copy code below, paste in terminal, press enter and follow onscreen instructions.
-`wget http://dl.dropbox.com/u/18712538/Synology/headphonesinstall_syn.sh && chmod +x headphonesinstall_syn.sh && ./headphonesinstall_syn.sh`
