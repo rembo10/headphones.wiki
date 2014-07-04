@@ -1,13 +1,11 @@
-Headphones is a SABnzbd add-on that automates your music downloading. It's written in Python so it works on pretty much all systems, and it's easy to setup and configure.
+Headphones is a tool that automates your music downloading. It's written in Python so it works on pretty much all systems, and it's easy to setup and configure. Downloading with NZBGet, SabNZBd and torrent is supported.
 
 You can import all your favorite artists from iTunes, and keep an eye out for any new albums they might be releasing.
 
 It can be configured to work with a few search providers, including NZBs.org and Newznab servers. Just enter your account details and you're ready to go.
 
-Installation is just as easy, just download it, and run "python headphones.py" (you can add a -q or -d in there to daemonize the app)
 
 
-  
 ##Guides
 [[Usage Guide]] _Configure Headphones, a guide to all config-options available._  
 [[Installation]] _Install Headphones on Windows, Mac, Linux or Synology NAS._  
