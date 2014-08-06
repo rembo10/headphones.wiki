@@ -1,4 +1,4 @@
-This page presents some guides to help fix common problems
+This page presents some guides to help fix common problems. If your problem is not listed, please file an issue INCLUDING verbose logging. See [README.md](https://github.com/rembo10/headphones/blob/master/README.md) for more information.
 
 ## Toggling verbose ##
 By default, Headphones does not log verbose (also known as debug information). However, this information is extremely useful in solving problems. There are two ways of toggling verbose mode.
@@ -9,7 +9,7 @@ By default, Headphones does not log verbose (also known as debug information). H
 The second option will be the easiest option, especially for Synology users.
 
 ## Common log errors ##
-Tips and help regarding common log errors.
+Tips and help regarding common (web) log errors.
 
 ### Cannot reach MusicBrainz server ###
 Symptons:
@@ -24,7 +24,7 @@ Solutions:
 * Try a different mirror
 * Setup your [own mirror](https://github.com/rembo10/headphones/wiki/Setting-Up-a-Local-Musicbrainz-Mirror)
 
-## Request errors ##
+### Request errors ###
 Symptons:
 
 You see messages similar to this, while Headphones is searching:
@@ -48,12 +48,15 @@ Use the following commands to _reset_ your repository.
 
 * `cd /path/to/heapdhones`
 * `git branch` should list either `master` or `develop`.
+* `git remote show origin` should exist and point to https://github.com/rembo10/headphones
 * `git reset --hard` &mdash; this WILL overwrite all local changes! It will spare your config and database.
 * `git remote update`
-* `git pull`
+* `git pull origin master` or `git pull origin develop`
 
 ### Reinstallation ###
-There are some issues with specific version of Headphones for Synology, where the first method will not work (issue see #1770, #1742 and #1774). The following provide the base steps to reinstall Headphones, and should be tailored to your specific installation.
+There are some issues with specific version of Headphones for Synology, where the first method will not work (see issues #1770, #1742 and #1774). The following provides some steps to reinstall Headphones, but should be tailored to your specific installation. 
+
+For Synology users it may be necessary to specify the full path to the `git` binary.
 
 * `cd /path/to/heapdhones`
 * Backup your database and config file. In my case, I just copy them to the parent folder. Make sure you have copied them!
