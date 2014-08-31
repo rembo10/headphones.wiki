@@ -1,6 +1,6 @@
 This page presents some guides to help fix common problems. If your problem is not listed, please file an issue INCLUDING verbose logging. See [README.md](https://github.com/rembo10/headphones/blob/master/README.md) for more information.
 
-## Toggling verbose ##
+## First of all: toggle verbose ##
 By default, Headphones does not log verbose (also known as debug information). However, this information is extremely useful in solving problems. There are two ways of toggling verbose mode.
 
 * Modify the command line arguments to include the `--verbose` (or `-v`) option. Do note that the `--verbose` option may conflicts with `--quiet` (web log only) and `--daemon` (no terminal output), but it will always print to the web log.
@@ -8,16 +8,13 @@ By default, Headphones does not log verbose (also known as debug information). H
 
 The second option will be the easiest option, especially for Synology users.
 
-## Common log errors ##
-Tips and help regarding common (web) log errors.
-
-### Cannot reach MusicBrainz server ###
-Symptons:
+## Cannot reach MusicBrainz server ##
+_Symptons_:
 ```
 WARNING Attempt to query MusicBrainz for XXXX failed (retried 3 times, caused by: HTTP Error 502: Bad Gateway)
 ```
 
-Solutions:
+_Solutions_:
 * In case you're on the VIP server:
   * Make sure you have selected the right mirror under 'Advanced Settings'
   * Check your credentials
@@ -25,14 +22,14 @@ Solutions:
 * Setup your [own mirror](https://github.com/rembo10/headphones/wiki/Setting-Up-a-Local-Musicbrainz-Mirror)
 
 ### Request errors ###
-Symptons:
+_Symptons_:
 
 You see messages similar to this, while Headphones is searching:
 ```
 ERROR Request raised HTTP error with status code 401 (local request error).
 ```
 
-Solutions:
+_Solutions_:
 * Verify your search providers
 * See if the status code can help you:
   * 401 &mdash; Unauthorized: check if credentials are required
@@ -40,7 +37,15 @@ Solutions:
   * 404 &mdash; Requested URL not found. Turn on verbose, and see what url is requested
   * 5xx &mdash; Remote server error, nothing you can do right now
 
-## Problems with auto update ##
+## (Auto) update does not work ##
+_Symptons_:
+
+Headphones tells you there is a new version available, but you an update fails (the version number does not change).
+
+_Solutions_:
+
+First of all, make sure Headphones has write access to the installation.
+
 The auto-update function of Headphones uses [Git](http://en.wikipedia.org/wiki/Git_(software)) to update to the latest version. It may happen that the auto update will fail, and manual action is required. It is assumed that you have a recent version of Git installed. 
 
 ### Manual update ###
