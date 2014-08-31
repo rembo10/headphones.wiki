@@ -1,7 +1,7 @@
 This page presents some guides to help fix common problems. If your problem is not listed, please file an issue INCLUDING verbose logging. See [README.md](https://github.com/rembo10/headphones/blob/master/README.md) for more information.
 
 ## First of all: toggle verbose ##
-By default, Headphones does not log verbose (also known as debug information). However, this information is extremely useful in solving problems. There are two ways of toggling verbose mode.
+Headphones does not turn on verbose logging (also known as debug information) for efficiency reasons. While this information is extremely useful in solving problems, it is the first thing that you should enable in case of problems. There are two ways of toggling verbose mode.
 
 * Modify the command line arguments to include the `--verbose` (or `-v`) option. Do note that the `--verbose` option may conflicts with `--quiet` (web log only) and `--daemon` (no terminal output), but it will always print to the web log.
 * Toggle verbose mode via `http://ip:port/toggleVerbose`. You should see in the web log if verbose is turned on or off. This option is not permanent, and will be restored on the next start.
@@ -18,6 +18,7 @@ _Solutions_:
 * In case you're on the VIP server:
   * Make sure you have selected the right mirror under 'Advanced Settings'
   * Check your credentials
+  * Reset your credentials, see [here](https://github.com/rembo10/headphones/wiki/Musicbrainz-mirrors#401-error--reset-vip-musicbrainz-mirror-account-info)
 * Try a different mirror
 * Setup your [own mirror](https://github.com/rembo10/headphones/wiki/Setting-Up-a-Local-Musicbrainz-Mirror)
 
@@ -72,3 +73,20 @@ For Synology users it may be necessary to specify the full path to the `git` bin
 * `git clone https://github.com/rembo10/headphones /path/to/headphones`
 * In case you run Headphones as a different user, make sure the Headphones user owns the directory for writing.
   * `chown -R headphones:headphones /path/to/headphones`
+
+## SSL-enabled servers don't work ##
+_Symptons:_
+
+When using SSL-enabled search providers (ones starting with HTTPS in their URL), it fails to connect and return search results. Optionally, if I surf to the URL, my browser gives a certificate warning.
+
+_Solutions_:
+* Check if the server actually uses HTTPS.
+* Ask the server operator to fix the certificate.
+* Install the Certificate Authority, so the certificate is trusted by the system
+* Disable certificate check in Headphones. **This poses a security risk, because from now on, all HTTPS connections are susceptible to man-in-the-middle attacks!**
+  * Make sure Headphones is configured and running
+  * Quit Headphones. Make sure it quitted!
+  * Open `config.ini` in your favorite text editor
+  * Set `verify_cert_ssl` to `0`. The key should under the `[Advanced]` section, and by default, it should mention the value `1`
+  * Save the file.
+  * Start Headphones again.
