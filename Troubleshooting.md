@@ -1,4 +1,4 @@
-This page presents some guides to help fix common problems. If your problem is not listed, please file an issue INCLUDING verbose logging. See [README.md](https://github.com/rembo10/headphones/blob/master/README.md) for more information.
+This page presents some guides to help fix common problems. If your problem is not listed, or the steps below don't work, please file an issue INCLUDING verbose logging. See [README.md](https://github.com/rembo10/headphones/blob/master/README.md) for more information.
 
 ## First of all: toggle verbose ##
 Headphones does not turn on verbose logging (also known as debug information) for efficiency reasons. While this information is extremely useful in solving problems, it is the first thing that you should enable in case of problems. There are two ways of toggling verbose mode.
@@ -16,8 +16,8 @@ WARNING Attempt to query MusicBrainz for XXXX failed (retried 3 times, caused by
 
 _Solutions_:
 * In case you're on the VIP server:
-  * Make sure you have selected the right mirror under 'Advanced Settings'
-  * Check your credentials
+  * Make sure you have selected the right mirror under 'Advanced Settings' (could relate to 5xx errors).
+  * Check your credentials (you probably get code 401)
   * Reset your credentials, see [here](https://github.com/rembo10/headphones/wiki/Musicbrainz-mirrors#401-error--reset-vip-musicbrainz-mirror-account-info)
 * Try a different mirror
 * Setup your [own mirror](https://github.com/rembo10/headphones/wiki/Setting-Up-a-Local-Musicbrainz-Mirror)
