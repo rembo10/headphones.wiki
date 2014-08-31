@@ -41,7 +41,7 @@ _Solutions_:
 ## (Auto) update does not work ##
 _Symptons_:
 
-Headphones tells you there is a new version available, but you an update fails (the version number does not change).
+Headphones tells you there is a new version available, but an update fails. The version number does not change.
 
 _Solutions_:
 
