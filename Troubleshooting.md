@@ -74,7 +74,7 @@ There are some issues with specific version of Headphones for Synology, where th
 * In case you run Headphones as a different user, make sure the Headphones user owns the directory for writing.
   * `chown -R headphones:headphones /path/to/headphones`
 
-## SSL-enabled servers don't work ##
+## SSL-enabled servers/indexers/search providers don't work ##
 _Symptons:_
 
 When using SSL-enabled search providers (ones starting with HTTPS in their URL), it fails to connect and return search results. Optionally, if I surf to the URL, my browser gives a certificate warning.
@@ -90,3 +90,18 @@ _Solutions_:
   * Set `verify_cert_ssl` to `0`. The key should under the `[Advanced]` section, and by default, it should mention the value `1`
   * Save the file.
   * Start Headphones again.
+
+## Settings cannot be saved or disappear ##
+_Symptons_:
+When I settings are saved, they don't persist. 
+
+Or: 
+
+When I go to some field, it stays empty, while others save perfectly.
+
+_Solutions_:
+* Make sure your config file exists and is writable.
+* Web server settings (such as username/password) are only effective when Headphones is restarted
+* Try to access Headphones directly by IP (no proxy, forwarding etc. See issue #1858)
+* Verify the log that settings are saved. There should be a log entry when settings are saved.
+* Disable auto complete. There are reports of browsers autocompleting fields.
