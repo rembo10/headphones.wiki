@@ -1,4 +1,6 @@
-This page presents some guides to help fix common problems. If your problem is not listed, or the steps below don't work, please file an issue INCLUDING verbose logging. Please note that the issue tracker **is not** a support forum, and is primarily used to submit bugs, improvements or feature requests. We are glad to help you, but please understand that we don't have a crystal ball that can look into your problem. See [README.md](https://github.com/rembo10/headphones/blob/master/README.md) for more information.
+This page presents some guides to help fix common problems. If your problem is not listed, or the steps below don't work, please file an issue INCLUDING verbose logging. 
+
+Please note that the issue tracker **is not** a support forum, and is primarily used to submit bugs, improvements or feature requests. We are glad to help you, but please understand that we don't have a crystal ball that can look into your problem. See [README.md](https://github.com/rembo10/headphones/blob/master/README.md) for more information.
 
 ## First of all: toggle verbose ##
 Headphones does not turn on verbose logging (also known as debug information) for efficiency reasons. While this information is extremely useful in solving problems, it is the first thing that you should enable in case of problems. There are two ways of toggling verbose mode.
