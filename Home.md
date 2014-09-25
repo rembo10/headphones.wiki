@@ -1,12 +1,9 @@
 Headphones is a tool that automates your music downloading. It's written in Python so it works on pretty much all systems, and it's easy to setup and configure. Downloading with NZBGet, SabNZBd and torrent is supported.
 
-You can import all your favorite artists from iTunes, and keep an eye out for any new albums they might be releasing.
-
 It can be configured to work with a few search providers, including NZBs.org and Newznab servers. Just enter your account details and you're ready to go.
 
 
-
-##Guides
+## Guides
 [[Usage Guide]] _Configure Headphones, a guide to all config-options available._  
 [[Installation]] _Install Headphones on Windows, Mac, Linux or Synology NAS._  
 [[Install as a daemon]] _Start Headphones as a daemon on *buntu-systems/servers._  
@@ -14,10 +11,8 @@ It can be configured to work with a few search providers, including NZBs.org and
 [[Musicbrainz Mirrors]] _Configure or set-up a Musicbrainz Mirror._ 
 
 
-
 ## External links about Headphones
 [Sabnzbd forum](http://forums.sabnzbd.org/index.php?PHPSESSID=3p14d530j0k0ugdln10o61c615&topic=6486.0) _Discussion_  
 [Total HTPC](http://www.totalhtpc.com/headphones-sickbeard-for-music/) _How to_  
 [Tweakblogs](http://mar2zz.tweakblogs.net/blog/6704/headphones.html) _How to (dutch)_   
 [XBMC forum](http://forum.xbmc.org/showthread.php?t=103688) _Discussion_  
- 
