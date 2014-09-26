@@ -6,6 +6,9 @@ It can be configured to work with a few search providers, including NZBs.org and
 ## Guides
 * [[Usage Guide]] &mdash; Configure Headphones, a guide to all config-options available.
 * [[Installation]] &mdash; Install Headphones on Windows, Mac, Linux or Synology NAS.
+* [[Troubleshooting]] &mdash; Tips and tricks for commong problems.
+
+More advanced:
 * [[Install as a daemon]] &mdash; Start Headphones as a daemon on *buntu-systems/servers.
 * [[XLD Re Encoding on OSX]] &mdash; Set up and configure XLD to re-encode albums on OS X. 
 * [[Musicbrainz Mirrors]] &mdash; Configure or set-up a Musicbrainz Mirror.
