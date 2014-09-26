@@ -1,6 +1,8 @@
 This page presents some guides to help fix common problems. If your problem is not listed, or the steps below don't work, please file an issue INCLUDING verbose logging. 
 
-Please note that the issue tracker **is not** a support forum. It is primarily used to submit bugs, improvements or feature requests. We are glad to help you, to make sure the problem is not the cause of Headphones. But **please** understand that we don't have a crystal ball that can look into your problem. Every system is different. Furthermore, don't expect from us that we provide a complete answer step-by-step. We voluntarily try to help you, but please understand we just don't have the time to work out every problem. Therefore, we **assume** you understand what we reply. If not, we advice you to look for support in general forums on the internet.
+Please note that the issue tracker **is not** a support forum. It is primarily used to submit bugs, improvements or feature requests. We are glad to help you, to make sure the problem is not the cause of Headphones. But **please** understand that we don't have a crystal ball that can look into your problem. Every system is different. 
+
+Furthermore, don't expect from us that we provide a complete answer step-by-step. We voluntarily try to help you, but please understand we just don't have the time to work out every problem. Therefore, we **assume** you understand what we reply. If not, we advice you to look for support in general forums on the internet.
 
 See [README.md](https://github.com/rembo10/headphones/blob/master/README.md) for more information.
 
