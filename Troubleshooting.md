@@ -1,6 +1,6 @@
 This page presents some guides to help fix common problems. If your problem is not listed, or the steps below don't work, please file an issue INCLUDING verbose logging. 
 
-Please note that the issue tracker **is not** a support forum. It is primarily used to submit bugs, improvements or feature requests. We are glad to help you to make sure the problem is not caused by Headphones. _Please_ understand that we don't have a crystal ball that can look into your problem. Every system is different. 
+Please note that the issue tracker **is not** a support forum. It is primarily used to submit bugs, improvements or feature requests. We are glad to help you and make sure the problem is not caused by Headphones. _Please_ understand that we don't have a crystal ball that can look into your problem. Every problem and system is different. 
 
 Furthermore, don't expect from us that we provide a complete answer step-by-step. We voluntarily try to help you, so _please_ understand that we just don't have unlimited time to help you in detail. Therefore, we **assume** you understand what we reply. If not, we advice you to look for support on internet forums.
 
