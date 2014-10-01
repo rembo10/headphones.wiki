@@ -134,7 +134,7 @@ _Solutions_:
 
 ## Snatched downloads aren't picked up by downloader
 _Symptons_:
-When Headphones snatches a release, it doesn't appear in my download list of my downloader (NZBget, SABnzbd, uTorrent etc.).
+When Headphones snatches a release, it doesn't appear in my downloader (NZBget, SABnzbd, Transmission, uTorrent, black hole).
 
 _Solutions_:
 * If some error occurs, they should appear in the logs. Don't forget to check the log file of your downloader.
