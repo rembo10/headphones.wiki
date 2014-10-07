@@ -48,10 +48,10 @@ ERROR Request raised HTTP error with status code 401 (local request error).
 _Solutions_:
 * Verify your search providers
 * See if the status code can help you:
-  * 401 &mdash; Unauthorized: check if credentials are required
-  * 403 &mdash; Access denied: check if your credentials are correct
-  * 404 &mdash; Requested URL not found. Turn on verbose, and see what url is requested
-  * 5xx &mdash; Remote server error, nothing you can do right now
+  * 401 &mdash; Unauthorized: check if credentials are required.
+  * 403 &mdash; Access denied: check if your credentials are correct.
+  * 404 &mdash; Requested URL not found. Turn on verbose to see the url that is requested. Not that 404 isn't an error per se. For instance, the KAT search provider returns 404 to indicate no results.
+  * 5xx &mdash; Remote server error, nothing you can do right now.
 
 ## (Auto) update does not work ##
 _Symptons_:
