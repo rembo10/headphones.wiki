@@ -50,7 +50,7 @@ _Solutions_:
 * See if the status code can help you:
   * 401 &mdash; Unauthorized: check if credentials are required.
   * 403 &mdash; Access denied: check if your credentials are correct.
-  * 404 &mdash; Requested URL not found. Turn on verbose to see the url that is requested. Not that 404 isn't an error per se. For instance, the KAT search provider returns 404 to indicate no results.
+  * 404 &mdash; Requested URL not found. Turn on verbose to see the URL that is being requested. Note that 404 isn't an error per se. For instance, the KAT search provider returns 404 to indicate no results.
   * 5xx &mdash; Remote server error, nothing you can do right now.
 
 ## (Auto) update does not work ##
