@@ -1,4 +1,4 @@
-This page presents some guides to help fix common problems. If your problem is not listed, or the steps below don't work, please file an issue **including** verbose logging. Please use [proper formatting](https://help.github.com/articles/github-flavored-markdown/), and include your logs in code blocks.
+This page presents some guides to help fix common problems. If your problem is not listed, or the steps below don't work, please file an issue **including** verbose logging. Please use [proper formatting](https://help.github.com/articles/github-flavored-markdown/), and past your logs in code blocks.
 
 Please note that the issue tracker **is not** a support forum. It is primarily used to submit bugs, improvements or feature requests. We are glad to help you and make sure the problem is not caused by Headphones. _Please_ understand that we don't have a crystal ball that can look into your problem. Every problem and system is different. 
 
