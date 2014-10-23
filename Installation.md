@@ -54,8 +54,10 @@ _These guides assume you have python installed already._
 5. Headphones will be loaded in your browser or listening @ http://localhost:8181
 6. For autostartup (ubuntu): [[Install as a daemon]]
 
-
 ## Ubuntu installscript
 1. copy code below, paste in terminal, press enter and follow onscreen instructions.  
 `wget http://dl.dropbox.com/u/18712538/Headphones/headphonesinstall.sh && sudo chmod +x headphonesinstall.sh && ./headphonesinstall.sh`
 ((Link Broken))
+
+## Raspberry Pi
+[Full Guide including Startup Script](http://www.htpcguides.com/install-headphones-raspberry-pi-usenet-music/)
