@@ -7,7 +7,7 @@ _These guides assume you have python installed already._
 3. Headphones can be accessed at `http://ipadress_synology:8181`
 
 ## Windows
-[Screenshot Guide including Git and Startup Script](http://www.htpcguides.com/install-headphones-windows-usenet-torrent-music/)
+[Screenshot Guide including Git, Python and Startup Script](http://www.htpcguides.com/install-headphones-windows-usenet-torrent-music/)
 
 1. Download Headphones from github: https://github.com/rembo10/headphones/zipball/master
 2. Extract the zipfile.  
