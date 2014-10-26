@@ -71,6 +71,8 @@ The auto-update function of Headphones uses [Git](http://en.wikipedia.org/wiki/G
 
 For Synology users it may be necessary to specify the full path to the `git` binary.
 
+*Note:* in some cases, you'll have to cleanup the `*.pyc` files that Python generates automatically. On Linux, this can be done via `find . -name "*.pyc" -exec rm -rf {} \;`, in the root directory.
+
 ### Manual update ###
 Use the following commands to _reset_ your repository. Backup your configuration and database files, just in case.
 
