@@ -16,6 +16,8 @@ _These guides assume you have python installed already._
 5. Create a shortcut to headphones.py and copy that to your startup folder (C:\Documents and Settings\Username\Start Menu\Programs\Startup) to startup Headphones when Windows starts. 
 
 ## Mac OSX
+[Screenshot Guide](http://www.htpcguides.com/install-headphones-mac-osx-usenet-torrent-music/)
+
 1. Download Headphones from github: https://github.com/rembo10/headphones/zipball/master
 2. Extract the zip.
 3. Open a terminal (in /Applications/Utilities)
