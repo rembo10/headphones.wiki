@@ -33,7 +33,7 @@ When it continues, the next step is the actual post processing. Files will be re
 
 In the last step, it will "match" the files and mark it as downloaded. Sometimes a download does not match a specific releas. For instance, one release has 13 tracks, but your download has only 12. If you visit a release page, you can switch a release, so it will match properly.
 
-## Settings
+## Configuring Headphones
 Click on the Gear Icon in the tab. That will bring you to a screen where you can configure Headphones to correctly on your system. You can change multiple settings under different tabs. When you are finished, click "Save Changes".
 
 We will describe the different tabs below.
