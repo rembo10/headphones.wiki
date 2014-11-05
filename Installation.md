@@ -17,21 +17,35 @@ This guide assume you have Python 2.6 or 2.7 installed already. Note that Python
 ## Mac OSX
 [Screenshot Guide](http://www.htpcguides.com/install-headphones-mac-osx-usenet-torrent-music/)
 
-1. Download Headphones from github: https://github.com/rembo10/headphones/zipball/master
-2. Extract the zip to `/Applications/Headphones`.
-3. Open a terminal (in /Applications/Utilities)
-4. Type: cd and drag the extracted Headphones-folder into the terminal.
-5. Type: python Headphones.py
-6. Headphones will be loaded in your browser or listening @ http://localhost:8181.  
-6. To start Headphones on startup, refer to [[Install as a daemon]]
+Headphones will be installed to `/Applications/Headphones`
+
+* Method 1 (easy):
+  * Download Headphones from GitHub: https://github.com/rembo10/headphones/zipball/master
+  * Extract the zip to `/Applications/Headphones`. Make sure you extract the files directly in the root.
+  * Open a terminal
+  * Type: `cd /Applications/Headphones`
+* Method 2 (preferred):
+  * Open a terminal
+  * Install Git. This can be done via `xcode-select --install`
+  * Type: `cd /Applications/Headphones`
+  * Type: `git clone git clone https://github.com/rembo10/headphones.git Headphones`
+* Type: `python Headphones.py`
+* Headphones will be loaded in your browser or listening @ http://localhost:8181.  
+* To start Headphones on startup, refer to [[Install as a daemon]]
 
 ## Linux (terminal installation)
-1. Install git (e.g. apt-get install git-core)
-2. Type: git clone https://github.com/rembo10/headphones.git
-3. Type: cd headphones
-4. Type: python Headphones.py
-5. Headphones will be loaded in your browser or listening @ http://localhost:8181
-6. To start Headphones on startup, refer to [[Install as a daemon]]
+Headphones will be installed to `/opt/headphones`.
+
+* Open a terminal
+* Install Git
+  * Ubuntu/Debian: `sudo apt-get install git-core`
+  * Fedora: `sudo yum install git`
+* Type: `cd /opt`.
+* Type: `git clone https://github.com/rembo10/headphones.git`
+* Type: `cd headphones`
+* Type: `python Headphones.py`
+* Headphones will be loaded in your browser or listening @ http://localhost:8181
+* To start Headphones on startup, refer to [[Install as a daemon]]
 
 ## Raspberry Pi
 [Full Guide including Startup Script](http://www.htpcguides.com/install-headphones-raspberry-pi-usenet-music/)
