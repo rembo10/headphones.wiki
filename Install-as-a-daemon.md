@@ -1,7 +1,5 @@
 These steps are presented as guidelines. Your results may vary, depending on operating system, installation path and other settings.
 
-For any installation, consider turning off the setting `Launch Browser on Startup`, so it doesn't launch when starting your computer.
-
 ## Ubuntu
 This installation assumes Headphones is installed to `/opt/headphones`. Make sure all paths are correct and accessible. A common mistake is that a daemon user has no write permissions.
 
@@ -25,24 +23,7 @@ This installation assumes Headphones is installed to `/opt/headphones`. Make sur
 * `/opt/etc/init.d/S99headphones.sh [start | stop | restart | update]`
 
 ## Mac OS X
-Tested on Mac OS X 10.8.2. Create the file `~/Library/LaunchAgents/com.rembo10.headphones.plist`, and add the contents below. Be sure to update the path to `Headphones.py`
+Tested on Mac OS X 10.8.2. Assumes Headphones is installed to `/Applications/Headphones/`
 
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-      <key>Label</key>
-      <string>com.rembo10.headphones</string>
-      <key>ProgramArguments</key>
-      <array>
-             <string>/usr/bin/python</string>
-             <string>/path/to/headphones/Headphones.py</string>
-      </array>
-      <key>KeepAlive</key>
-      <true/>
-</dict>
-</plist>
-```
-
-To start/stop the service manually, run: `launchctl [load | unload] ~/Library/LaunchAgents/com.rembo10.headphones.plist`
+* `ln -s /Applications/Headphones/init-scripts/init.osx ~/Library/LaunchAgents/com.rembo10.headphones.plist`
+* `launchctl [load | unload] ~/Library/LaunchAgents/com.rembo10.headphones.plist`
