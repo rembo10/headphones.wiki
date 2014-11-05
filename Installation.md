@@ -1,4 +1,4 @@
-This guide assume you have Python 2.6 or 2.7 installed already. Note that Python 3.x is not supported.
+This guide assume you have Python 2.6 or 2.7 installed already. Python 3.x is not supported.
 
 ## Windows
 [Screenshot Guide including Git, Python and Startup Script](http://www.htpcguides.com/install-headphones-windows-usenet-torrent-music/)
