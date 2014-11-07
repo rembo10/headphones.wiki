@@ -151,7 +151,7 @@ _Solutions_:
 
 ## Headphones installed as daemon does not work
 _Symptons_:
-When I installed Headphones as a daemon, it does nothing when I start it (e.g. `service headphones start). 
+When I installed Headphones as a daemon, it does nothing when I start it (e.g. `service headphones start`). 
 
 Or:
 
