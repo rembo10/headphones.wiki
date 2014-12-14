@@ -36,6 +36,7 @@ Headphones will be installed to `/Applications/Headphones`
 * Method 2 (preferred):
   * Open a terminal
   * Install Git. This can be done via `xcode-select --install`
+  * Type: `mkdir /Applications/Headphones`
   * Type: `cd /Applications/Headphones`
   * Type: `git clone git clone https://github.com/rembo10/headphones.git Headphones`
 * Type: `python Headphones.py`
