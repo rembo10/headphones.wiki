@@ -181,7 +181,7 @@ _Solutions_:
 
 ## Scheduled tasks don't run ##
 _Symptoms_:
-My downloads in the post processing folder isn't picked up.
+My downloads in the post processing folder aren't picked up.
 
 _Solutions_:
 * Scheduled post processing (download scan interval) only picks up snatched downloads, not ones you put in the folder manually.
