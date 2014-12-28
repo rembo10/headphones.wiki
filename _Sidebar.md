@@ -1,0 +1,8 @@
+* [Cannot reach MusicBrainz server](https://github.com/rembo10/headphones/wiki/Troubleshooting#cannot-reach-musicbrainz-server)
+* [(Auto) update does not work](https://github.com/rembo10/headphones/wiki/Troubleshooting#auto-update-does-not-work)
+* [SSL-enabled servers/indexers/search providers don't work](https://github.com/rembo10/headphones/wiki/Troubleshooting#ssl-enabled-serversindexerssearch-providers-dont-work)
+* [Settings cannot be saved or disappear](https://github.com/rembo10/headphones/wiki/Troubleshooting#settings-cannot-be-saved-or-disappear)
+* [Snatched downloads aren't picked up by downloader](https://github.com/rembo10/headphones/wiki/Troubleshooting#snatched-downloads-arent-picked-up-by-downloader)
+* [Headphones installed as daemon does not work](https://github.com/rembo10/headphones/wiki/Troubleshooting#headphones-installed-as-daemon-does-not-work)
+* [Database problems](https://github.com/rembo10/headphones/wiki/Troubleshooting#database-problems)
+* [Scheduled tasks don't run](https://github.com/rembo10/headphones/wiki/Troubleshooting#scheduled-tasks-dont-run)
