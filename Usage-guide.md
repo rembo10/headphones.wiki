@@ -19,7 +19,7 @@ You might want Heapdhones to import your existing library. You can do this by he
 Alternatively, you can go to the "Import" tab to import your Last.FM artists. Enter your username, and click "Send". Headphones will now import your artists!
 
 ### Post Processing
-When Headphones searches for downloads, NZBs or Torrents will be send to your download client. Once in a while, Headphones will check if downloads are finished by looking in the "Post processing folder". Headphones expects each download to be in a separate folder, without any subfolders. Then, it will take an initial guess for the Artist and Album according to these rules:
+When Headphones searches for downloads, NZBs or Torrents will be sent to your download client. Once in a while, Headphones will check if downloads are finished by looking in the "Post processing folder". Headphones expects each download to be in a separate folder, without any subfolders. Then, it will take an initial guess for the Artist and Album according to these rules:
 
 * If Headphones snatched the download, it will try to find the folder by the download title.
 * If that fails, it will parse the folder name. A good folder name is `Artist - Album [Year]`.
