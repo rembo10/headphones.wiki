@@ -8,13 +8,13 @@ Due to the difficulties often created by syncing your local Headphones database 
 
 3) Save the settings and restart Headphones.
 
-# 401 Error / Reset VIP Musicbrainz Mirror Account Info
+# 401 Error / Reset Headphones VIP Server Password
 
-If you are seeing error 401 when connecting to the VIP server, follow the process below. This can also be used if you simply wish to change your VIP server login info.
+If you are seeing error 401 when connecting to the VIP server, follow the process below. This can also be used if you simply wish to change your VIP server password.
 
-1) Go here: http://headphones.codeshy.com/vip/updateusername.php
+1) Go here: http://headphones.codeshy.com/vip/resetpassword
 
-2) Enter the same email address that you registered with. Choose a new username (if desired) and a new password.
+2) Enter the same email address and username that you registered with. Choose a new password.
 
 3) Update your information in Headphones, save the settings, and restart.
 
