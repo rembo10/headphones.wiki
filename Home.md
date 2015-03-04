@@ -2,6 +2,8 @@ Headphones is a tool that automates your music downloading. It's written in Pyth
 
 It can be configured to work with a few search providers, including NZBs.org and Newznab servers. Just enter your account details and you're ready to go.
 
+For information about the Headphones VIP Server, click here:
+https://github.com/rembo10/headphones/wiki/Headphones-VIP-Server-Information
 
 ## Guides
 * [[Usage Guide]] &mdash; Configure Headphones, a guide to all config-options available.
