@@ -27,7 +27,7 @@ When Headphones searches for downloads, NZBs or Torrents will be sent to your do
 * If that fails, it will try take the "Release Group ID" from the folder name.
 * If that fails, it will just try the folder name.
 
-If it has a guess, it will verify the guess. Verification means it will scan the file names, track lengths and more, and make sure it matches the release it guessed. If this fails, the folder will be marked as unprocessed.
+If it has a guess, it will verify the guess. Verification means it will scan the file names, track lengths and more, and make sure it matches the release it guessed. If this fails, the folder will be marked as unprocessed. Parsing file names may be easy for humans, but may be hard for computers. Sometime you just have to help.
 
 When it continues, the next step is the actual post processing. Files will be renamed, moved and corrected according to your preferences.
 
