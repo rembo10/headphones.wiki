@@ -12,6 +12,7 @@ This installation assumes Headphones is installed to `/opt/headphones`. Make sur
 * `sudo chmod +x /opt/headphones/init-scripts/init.ubuntu`
 * `sudo ln -s /opt/headphones/init-scripts/init.ubuntu /etc/init.d/headphones`
 * `sudo update-rc.d headphones defaults`
+* `sudo update-rc.d headphones enable`
 * `sudo service headphones [start | stop | reload | restart]`
 
 ## CentOS / RedHat
