@@ -21,12 +21,12 @@ This installation assumes Headphones is installed to `/home/sabnzbd/headphones`.
 * `sudo adduser --system sabnzbd`
 * `mkdir /home/sabnzbd`
 * `mkdir /etc/headphones`
-* `mkdir -R chown sabnzbd:sabnzbd /home/sabnzbd`
 * `cd /home/sabnzbd`
 * `git clone https://github.com/rembo10/headphones.git`
 * `sudo cp /home/sabnzbd/headphones/init-scripts/init.fedora.centos.systemd /home/sabnzbd/headphones/init-scripts/headphones.service`
 * `sudo chmod +x /home/sabnzbd/headphones/init-scripts/headphones.service`
 * `sudo touch /etc/headphones/headphones.ini`
+* `sudo chown -R sabnzbd:sabnzbd /home/sabnzbd`
 * `sudo chown sabnzbd:sabnzbd /etc/headphones/headphones.ini`
 * `sudo cp /home/sabnzbd/headphones/init-scripts/headphones.service /lib/systemd/system/headphones.service`
 * `sudo systemctl daemon-reload`
