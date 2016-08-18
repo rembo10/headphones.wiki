@@ -14,7 +14,7 @@ An album is refered to as a release group, because one album can have multiple r
 If you want to change artist or album information, you can contribute to [MusicBrainz](http://www.musicbrainz.org).
 
 ### Importing music
-You might want Heapdhones to import your existing library. You can do this by heading over to the "Manage" page and check the "Scan Music Library" tab. Make sure to check the "Automatically scan library" and "Auto-add new artists". As soon as you click "Save changes and scan", Headphones will read your library.
+You might want Headphones to import your existing library. You can do this by heading over to the "Manage" page and check the "Scan Music Library" tab. Make sure to check the "Automatically scan library" and "Auto-add new artists". As soon as you click "Save changes and scan", Headphones will read your library.
 
 Alternatively, you can go to the "Import" tab to import your Last.FM artists. Enter your username, and click "Send". Headphones will now import your artists!
 
