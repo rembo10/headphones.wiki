@@ -38,10 +38,10 @@ Headphones will be installed to `/Applications/Headphones`
   * Install Git. This can be done via `xcode-select --install`
   * Type: `cd /Applications`
   * Type: `git clone https://github.com/rembo10/headphones.git Headphones`
-* `cd /Applications/Headphones`
-* Type: `python Headphones.py`
-* Headphones will be loaded in your browser or listening @ http://localhost:8181.  
-* To start Headphones on startup, refer to [[Install as a daemon]]
+  * Type: `cd /Applications/Headphones`
+  * Type: `python Headphones.py`
+  * Headphones will be loaded in your browser or listening @ http://localhost:8181.  
+  * To start Headphones on startup, refer to [[Install as a daemon]]
 
 ## Synology NAS
 1. Add the [SynoCommunity package repository](https://synocommunity.com/)
