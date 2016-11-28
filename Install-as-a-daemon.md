@@ -14,7 +14,7 @@ This installation assumes Headphones is installed to `/opt/headphones`. Make sur
 * `sudo update-rc.d headphones defaults`
 * `sudo update-rc.d headphones enable`
 * `sudo service headphones [start | stop | reload | restart | status]`
-* `On Debian, you will need to stop the service with 'service headphones stop', modify /opt/headphones/config.ini and change the 'localhost' entry to 0.0.0.0 and then restart the service with 'service headphones start' to allow access from another machine.`
+* `To allow Headphones WebGUI access from another machine, you will need to stop the service with 'service headphones stop', modify /opt/headphones/config.ini, change the 'localhost' entry to 0.0.0.0 and then restart the service with 'service headphones start'.
 
 ## CentOS / RedHat
 This installation assumes Headphones is installed to `/home/sabnzbd/headphones`. Make sure all paths are correct and accessible. A common mistake is that a daemon user has no read and/or write permissions.
