@@ -33,6 +33,7 @@ Headphones will be installed to `/Applications/Headphones`
   * Extract the zip to `/Applications/Headphones`. Make sure you extract the files directly in the root.
   * Open a terminal
   * Type: `cd /Applications/Headphones`
+  * Type: `python Headphones.py`
 * Method 2 (preferred):
   * Open a terminal
   * Install Git. This can be done via `xcode-select --install`
@@ -40,8 +41,9 @@ Headphones will be installed to `/Applications/Headphones`
   * Type: `git clone https://github.com/rembo10/headphones.git Headphones`
   * Type: `cd /Applications/Headphones`
   * Type: `python Headphones.py`
-  * Headphones will be loaded in your browser or listening @ http://localhost:8181.  
-  * To start Headphones on startup, refer to [[Install as a daemon]]
+
+Headphones will be loaded in your browser or listening @ http://localhost:8181.  
+To start Headphones on startup, refer to [[Install as a daemon]]
 
 ## Synology NAS
 1. Add the [SynoCommunity package repository](https://synocommunity.com/)
