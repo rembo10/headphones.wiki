@@ -50,5 +50,9 @@ To start Headphones on startup, refer to [[Install as a daemon]]
 2. Download and install HeadPhones from the package center
 3. Headphones can be accessed at `http://ipadress_synology:8181`
 
+## Docker
+
+There is a docker container available at <https://hub.docker.com/r/linuxserver/headphones/>
+
 ## Raspberry Pi
 [Full Guide including Startup Script](http://www.htpcguides.com/install-headphones-raspberry-pi-usenet-music/)
