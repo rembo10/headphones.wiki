@@ -1,6 +1,6 @@
-This guide assume you have Python 2.6 or 2.7 installed already. Python 3.x is not supported.
-
 ## Windows
+This part assumes you have Python 2.6 or 2.7 installed already. Python 3.x is not supported.
+
 [Screenshot Guide including Git, Python and Startup Script](http://www.htpcguides.com/install-headphones-windows-usenet-torrent-music/)
 
 1. Download Headphones from GitHub: https://github.com/rembo10/headphones/zipball/master
