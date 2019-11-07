@@ -23,6 +23,19 @@ Headphones will be installed to `/opt/headphones`.
 * Headphones will be loaded in your browser or listening @ http://localhost:8181
 * To start Headphones on startup, refer to [[Install as a daemon]]
 
+## FreeBSD
+Headphones will be installed to `/usr/local/headphones`.
+
+* Open a terminal 
+* Install Git: `sudo pkg install git`
+* Install Python 2.7: `sudo pkg install python27`
+* Install SQLite3 from Python2.7: `sudo pkg install py27-sqlite3`
+* Move to install directory, `cd /usr/local`
+* Clone the repository, `git clone https://github.com/rembo10/headphones.git`
+* cd to the repository, `cd headphones`
+* Run the server, `python2.7 Headphones.py`
+* Headphones will be loaded in your browser or listening on port 8181.
+
 ## Mac OSX
 [Screenshot Guide](http://www.htpcguides.com/install-headphones-mac-osx-usenet-torrent-music/)
 
