@@ -65,7 +65,7 @@ To start Headphones on startup, refer to [[Install as a daemon]]
 
 ## Docker
 
-There is a docker container available at <https://hub.docker.com/r/linuxserver/headphones/>
+There is a Docker image available at <https://hub.docker.com/r/linuxserver/headphones/>
 
 ## Raspberry Pi
 [Full Guide including Startup Script](http://www.htpcguides.com/install-headphones-raspberry-pi-usenet-music/)
