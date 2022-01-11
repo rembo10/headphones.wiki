@@ -1,5 +1,7 @@
+These instructions are for the master branch. For python 3.5+ use the python3 branch.
+
 ## Windows
-This part assumes you have Python 2.6 or 2.7 installed already. Python 3.x is not supported.
+This part assumes you have Python 2.6 or 2.7 installed already.
 
 [Screenshot Guide including Git, Python and Startup Script](http://www.htpcguides.com/install-headphones-windows-usenet-torrent-music/)
 
