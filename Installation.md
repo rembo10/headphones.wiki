@@ -1,4 +1,4 @@
-These instructions are for the master branch. For python 3.5+ use the python3 branch.
+These instructions are for the master branch. For python 3.5+ use the develop branch.
 
 ## Windows
 This part assumes you have Python 2.6 or 2.7 installed already.
