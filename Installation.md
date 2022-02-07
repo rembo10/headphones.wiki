@@ -19,7 +19,7 @@ Headphones will be installed to `/opt/headphones`.
 * Type: `cd /opt`.
 * Type: `git clone https://github.com/rembo10/headphones.git`
 * Type: `cd headphones`
-* Type: `python Headphones.py`
+* Type: `python3 Headphones.py`
 * Headphones will be loaded in your browser or listening @ http://localhost:8181
 * To start Headphones on startup, refer to [[Install as a daemon]]
 
