@@ -1,7 +1,5 @@
-These instructions are for the master branch. For python 3.5+ use the develop branch.
-
 ## Windows
-This part assumes you have Python 2.6 or 2.7 installed already.
+This part assumes you have Python 3.6+ installed already.
 
 [Screenshot Guide including Git, Python and Startup Script](http://www.htpcguides.com/install-headphones-windows-usenet-torrent-music/)
 
@@ -30,32 +28,33 @@ Headphones will be installed to `/usr/local/headphones`.
 
 * Open a terminal 
 * Install Git: `sudo pkg install git`
-* Install Python 2.7: `sudo pkg install python27`
-* Install SQLite3 from Python2.7: `sudo pkg install py27-sqlite3`
+* Install Python 3.6+: `sudo pkg install python3`
+* Install SQLite3: `sudo pkg install sqlite3`
 * Move to install directory, `cd /usr/local`
 * Clone the repository, `git clone https://github.com/rembo10/headphones.git`
 * cd to the repository, `cd headphones`
 * Run the server, `python2.7 Headphones.py`
 * Headphones will be loaded in your browser or listening on port 8181.
 
-## Mac OSX
+## MacOS
 [Screenshot Guide](http://www.htpcguides.com/install-headphones-mac-osx-usenet-torrent-music/)
 
 Headphones will be installed to `/Applications/Headphones`
+You'll need to have python3, which can be installed, e.g., through the [homebrew](https://brew.sh/) package manager, or directly from [https://python.org](https://python.org)
 
 * Method 1 (easy):
   * Download Headphones from GitHub: https://github.com/rembo10/headphones/zipball/master
   * Extract the zip to `/Applications/Headphones`. Make sure you extract the files directly in the root.
   * Open a terminal
   * Type: `cd /Applications/Headphones`
-  * Type: `python Headphones.py`
+  * Type: `python3 Headphones.py`
 * Method 2 (preferred):
   * Open a terminal
   * Install Git. This can be done via `xcode-select --install`
   * Type: `cd /Applications`
   * Type: `git clone https://github.com/rembo10/headphones.git Headphones`
   * Type: `cd /Applications/Headphones`
-  * Type: `python Headphones.py`
+  * Type: `python3 Headphones.py`
 
 Headphones will be loaded in your browser or listening @ http://localhost:8181.  
 To start Headphones on startup, refer to [[Install as a daemon]]
