@@ -65,3 +65,32 @@ This assumes you have a working headphones.py.
 * `Settings` - Uncheck all boxes except "Allow task to be run on demand."
 * Click "OK" on the new task and supply your administrator credentials.
 * Script can be tested by right-click and `Run`.  You should see a new instance of python appear in your task manager.
+
+## Debian (systemd, non-root user)
+This configuration will set up a systemd service on your normal user, without root nor system users. The install dir can be anywhere on your home dir, but this guide assumes `~/headphones`.
+
+* Install headphones: `git clone https://github.com/rembo10/headphones.git`
+* Create a systemd user service: `nano ~/.config/systemd/user/headphones.service` (create folder if it doesn't exist)
+* An example service is provided below. Make sure to replace `YOUR_USERNAME` and choose a different data dir if you wish.
+  ```
+  [Unit]
+  Description=Headphones Service
+  After=network.target
+
+  [Service]
+  Type=simple
+  ExecStart=python3 Headphones.py --datadir userdata/
+  WorkingDirectory=/home/YOUR_USERNAME/headphones
+  Restart=on-failure
+  
+  [Install]
+  WantedBy=default.target
+  ```
+* Allow your user to linger: `loginctl enable-linger $USER`
+* Reload the systemd daemon: `systemctl --user daemon-reload`
+* Start the service `systemctl --user start headphones.service`
+* Optionally, enable the service (start at boot): `systemctl --user enable --now headphones.service`
+
+Note that you need to reload the daemon every time you modify the service file. Don't use `~/` as your home, since that's a shell glob and not a valid path.
+
+Check the server status with journalctl: `journalctl --user -u headphones.service`.
